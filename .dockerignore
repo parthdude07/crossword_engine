@@ -1,0 +1,15 @@
+*
+!main.py
+!grid.py
+!creator.py
+!player.py
+!mock_news.py
+!check_puzzle.py
+!serve.py
+!web/
+!web/*
+!outputs/
+!outputs/final-*.json
+!outputs/improvement_log.json
+!outputs/evaluation.json
+!outputs/report.md

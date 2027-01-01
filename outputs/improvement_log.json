@@ -1,0 +1,1367 @@
+[
+  {
+    "round": 1,
+    "date": "2026-12-24",
+    "scores": {
+      "sports_fan": 7,
+      "entertainment_fan": 7,
+      "current_affairs_fan": 7
+    },
+    "before": {
+      "headline/specialty": 0.7,
+      "headline/outside": 0.7,
+      "detail/specialty": 0.7,
+      "detail/outside": 0.7
+    },
+    "observed_success_failure": {
+      "headline/specialty": [
+        5,
+        0
+      ],
+      "headline/outside": [
+        16,
+        0
+      ],
+      "detail/specialty": [
+        0,
+        0
+      ],
+      "detail/outside": [
+        0,
+        3
+      ]
+    },
+    "after": {
+      "headline/specialty": 0.914286,
+      "headline/outside": 0.966667,
+      "detail/specialty": 0.7,
+      "detail/outside": 0.28
+    },
+    "headline_entries": 7,
+    "words": [
+      {
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 2,
+        "answer": "SHIELD",
+        "clue": "Rovers secure the ___ in extra time",
+        "topic": "sports",
+        "source": {
+          "title": "Rovers secure the shield in extra time",
+          "url": "https://example.invalid/2026-12-24/2",
+          "published_date": "2026-12-24"
+        }
+      },
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 2,
+        "answer": "SHELL",
+        "clue": "Museum restores a missing ___ collection",
+        "topic": "other",
+        "source": {
+          "title": "Museum restores a missing shell collection",
+          "url": "https://example.invalid/2026-12-24/7",
+          "published_date": "2026-12-24"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 9,
+        "answer": "REEDS",
+        "clue": "Garden opens a heated pond to visitors — Volunteers planted a ring of ___ along the bank.",
+        "topic": "other",
+        "source": {
+          "title": "Garden opens a heated pond to visitors",
+          "url": "https://example.invalid/2026-12-24/8",
+          "published_date": "2026-12-24"
+        }
+      },
+      {
+        "id": "3A",
+        "direction": "across",
+        "row": 3,
+        "col": 1,
+        "answer": "FERRY",
+        "clue": "Council approves a night ___ for commuters",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Council approves a night ferry for commuters",
+          "url": "https://example.invalid/2026-12-24/5",
+          "published_date": "2026-12-24"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 3,
+        "col": 4,
+        "answer": "RELAY",
+        "clue": "Harbour ___ squad sets a school record",
+        "topic": "sports",
+        "source": {
+          "title": "Harbour relay squad sets a school record",
+          "url": "https://example.invalid/2026-12-24/1",
+          "published_date": "2026-12-24"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 4,
+        "col": 6,
+        "answer": "POND",
+        "clue": "Garden opens a heated ___ to visitors",
+        "topic": "other",
+        "source": {
+          "title": "Garden opens a heated pond to visitors",
+          "url": "https://example.invalid/2026-12-24/8",
+          "published_date": "2026-12-24"
+        }
+      },
+      {
+        "id": "6D",
+        "direction": "down",
+        "row": 4,
+        "col": 7,
+        "answer": "OPERA",
+        "clue": "Midnight ___ moves into the old station",
+        "topic": "entertainment",
+        "source": {
+          "title": "Midnight opera moves into the old station",
+          "url": "https://example.invalid/2026-12-24/3",
+          "published_date": "2026-12-24"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 6,
+        "col": 3,
+        "answer": "TABLET",
+        "clue": "Repair shops test a shared ___ for bookings",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Repair shops test a shared tablet for bookings",
+          "url": "https://example.invalid/2026-12-24/6",
+          "published_date": "2026-12-24"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "SHIELD"
+          },
+          {
+            "word": "1D",
+            "guess": "SHELL"
+          },
+          {
+            "word": "3A",
+            "guess": "FERRY"
+          },
+          {
+            "word": "4D",
+            "guess": "RELAY"
+          },
+          {
+            "word": "7A",
+            "guess": "TABLET"
+          },
+          {
+            "word": "6D",
+            "guess": "OPERA"
+          },
+          {
+            "word": "5A",
+            "guess": "POND"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "SHIELD"
+          },
+          {
+            "word": "1D",
+            "guess": "SHELL"
+          },
+          {
+            "word": "3A",
+            "guess": "FERRY"
+          },
+          {
+            "word": "4D",
+            "guess": "RELAY"
+          },
+          {
+            "word": "7A",
+            "guess": "TABLET"
+          },
+          {
+            "word": "6D",
+            "guess": "OPERA"
+          },
+          {
+            "word": "5A",
+            "guess": "POND"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "SHIELD"
+          },
+          {
+            "word": "1D",
+            "guess": "SHELL"
+          },
+          {
+            "word": "3A",
+            "guess": "FERRY"
+          },
+          {
+            "word": "4D",
+            "guess": "RELAY"
+          },
+          {
+            "word": "7A",
+            "guess": "TABLET"
+          },
+          {
+            "word": "6D",
+            "guess": "OPERA"
+          },
+          {
+            "word": "5A",
+            "guess": "POND"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 7
+      }
+    ]
+  },
+  {
+    "round": 2,
+    "date": "2026-12-25",
+    "scores": {
+      "sports_fan": 5,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 6
+    },
+    "before": {
+      "headline/specialty": 0.914286,
+      "headline/outside": 0.966667,
+      "detail/specialty": 0.7,
+      "detail/outside": 0.28
+    },
+    "observed_success_failure": {
+      "headline/specialty": [
+        3,
+        0
+      ],
+      "headline/outside": [
+        12,
+        0
+      ],
+      "detail/specialty": [
+        1,
+        0
+      ],
+      "detail/outside": [
+        0,
+        8
+      ]
+    },
+    "after": {
+      "headline/specialty": 0.94,
+      "headline/outside": 0.98,
+      "detail/specialty": 0.8,
+      "detail/outside": 0.107692
+    },
+    "headline_entries": 5,
+    "words": [
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 2,
+        "answer": "CRATE",
+        "clue": "Rescuers release a young otter upriver — A floating ___ carried the animal to shore.",
+        "topic": "other",
+        "source": {
+          "title": "Rescuers release a young otter upriver",
+          "url": "https://example.invalid/2026-12-25/7",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 2,
+        "col": 9,
+        "answer": "PRESS",
+        "clue": "Library displays a printer's ___ upstairs",
+        "topic": "other",
+        "source": {
+          "title": "Library displays a printer's press upstairs",
+          "url": "https://example.invalid/2026-12-25/8",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "3A",
+        "direction": "across",
+        "row": 3,
+        "col": 5,
+        "answer": "MOTOR",
+        "clue": "Foundry unveils a lighter ___ for cargo bikes",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Foundry unveils a lighter motor for cargo bikes",
+          "url": "https://example.invalid/2026-12-25/6",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 3,
+        "col": 7,
+        "answer": "THEATRE",
+        "clue": "Puppet ___ returns to the market",
+        "topic": "entertainment",
+        "source": {
+          "title": "Puppet theatre returns to the market",
+          "url": "https://example.invalid/2026-12-25/4",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 5,
+        "col": 1,
+        "answer": "LEAF",
+        "clue": "Library displays a printer's press upstairs — Visitors can take home a single inked ___.",
+        "topic": "other",
+        "source": {
+          "title": "Library displays a printer's press upstairs",
+          "url": "https://example.invalid/2026-12-25/8",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "6D",
+        "direction": "down",
+        "row": 5,
+        "col": 3,
+        "answer": "ALLOY",
+        "clue": "Foundry unveils a lighter motor for cargo bikes — The casing uses recycled ___.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Foundry unveils a lighter motor for cargo bikes",
+          "url": "https://example.invalid/2026-12-25/6",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 6,
+        "col": 6,
+        "answer": "PASS",
+        "clue": "Assembly votes to extend the bus ___",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Assembly votes to extend the bus pass",
+          "url": "https://example.invalid/2026-12-25/5",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "8A",
+        "direction": "across",
+        "row": 8,
+        "col": 3,
+        "answer": "OTTER",
+        "clue": "Rescuers release a young ___ upriver",
+        "topic": "other",
+        "source": {
+          "title": "Rescuers release a young otter upriver",
+          "url": "https://example.invalid/2026-12-25/7",
+          "published_date": "2026-12-25"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "PRESS"
+          },
+          {
+            "word": "3A",
+            "guess": "MOTOR"
+          },
+          {
+            "word": "4D",
+            "guess": "THEATRE"
+          },
+          {
+            "word": "8A",
+            "guess": "OTTER"
+          },
+          {
+            "word": "7A",
+            "guess": "PASS"
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          },
+          {
+            "word": "6D",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 5
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "PRESS"
+          },
+          {
+            "word": "3A",
+            "guess": "MOTOR"
+          },
+          {
+            "word": "4D",
+            "guess": "THEATRE"
+          },
+          {
+            "word": "8A",
+            "guess": "OTTER"
+          },
+          {
+            "word": "7A",
+            "guess": "PASS"
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          },
+          {
+            "word": "6D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "PRESS"
+          },
+          {
+            "word": "3A",
+            "guess": "MOTOR"
+          },
+          {
+            "word": "4D",
+            "guess": "THEATRE"
+          },
+          {
+            "word": "8A",
+            "guess": "OTTER"
+          },
+          {
+            "word": "7A",
+            "guess": "PASS"
+          },
+          {
+            "word": "6D",
+            "guess": "ALLOY"
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      }
+    ]
+  },
+  {
+    "round": 3,
+    "date": "2026-12-26",
+    "scores": {
+      "sports_fan": 5,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 6
+    },
+    "before": {
+      "headline/specialty": 0.94,
+      "headline/outside": 0.98,
+      "detail/specialty": 0.8,
+      "detail/outside": 0.107692
+    },
+    "observed_success_failure": {
+      "headline/specialty": [
+        4,
+        0
+      ],
+      "headline/outside": [
+        11,
+        0
+      ],
+      "detail/specialty": [
+        1,
+        0
+      ],
+      "detail/outside": [
+        0,
+        8
+      ]
+    },
+    "after": {
+      "headline/specialty": 0.957143,
+      "headline/outside": 0.985366,
+      "detail/specialty": 0.85,
+      "detail/outside": 0.066667
+    },
+    "headline_entries": 5,
+    "words": [
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 2,
+        "answer": "RAIL",
+        "clue": "Harbour board backs a freight ___ spur",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Harbour board backs a freight rail spur",
+          "url": "https://example.invalid/2026-12-26/5",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "2A",
+        "direction": "across",
+        "row": 2,
+        "col": 1,
+        "answer": "BAND",
+        "clue": "Street ___ records a benefit single",
+        "topic": "entertainment",
+        "source": {
+          "title": "Street band records a benefit single",
+          "url": "https://example.invalid/2026-12-26/4",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 2,
+        "col": 4,
+        "answer": "DIVER",
+        "clue": "Junior ___ wins a regional title",
+        "topic": "sports",
+        "source": {
+          "title": "Junior diver wins a regional title",
+          "url": "https://example.invalid/2026-12-26/1",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 2,
+        "col": 8,
+        "answer": "SKATE",
+        "clue": "Aquarium welcomes its first ___ hatchling",
+        "topic": "other",
+        "source": {
+          "title": "Aquarium welcomes its first skate hatchling",
+          "url": "https://example.invalid/2026-12-26/8",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "5D",
+        "direction": "down",
+        "row": 5,
+        "col": 6,
+        "answer": "GUIDE",
+        "clue": "Park volunteers mark a new trail through marshland — Walkers can borrow a printed ___ at the gate.",
+        "topic": "other",
+        "source": {
+          "title": "Park volunteers mark a new trail through marshland",
+          "url": "https://example.invalid/2026-12-26/7",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 6,
+        "col": 3,
+        "answer": "TROUPE",
+        "clue": "Dance ___ stages a rooftop premiere",
+        "topic": "entertainment",
+        "source": {
+          "title": "Dance troupe stages a rooftop premiere",
+          "url": "https://example.invalid/2026-12-26/3",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 8,
+        "col": 6,
+        "answer": "DOCK",
+        "clue": "Harbour board backs a freight rail spur — The plan includes a sheltered loading ___.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Harbour board backs a freight rail spur",
+          "url": "https://example.invalid/2026-12-26/5",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "8A",
+        "direction": "across",
+        "row": 9,
+        "col": 2,
+        "answer": "STONE",
+        "clue": "Aquarium welcomes its first skate hatchling — Keepers found the egg case under a flat ___.",
+        "topic": "other",
+        "source": {
+          "title": "Aquarium welcomes its first skate hatchling",
+          "url": "https://example.invalid/2026-12-26/8",
+          "published_date": "2026-12-26"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "RAIL"
+          },
+          {
+            "word": "2A",
+            "guess": "BAND"
+          },
+          {
+            "word": "3D",
+            "guess": "DIVER"
+          },
+          {
+            "word": "6A",
+            "guess": "TROUPE"
+          },
+          {
+            "word": "4D",
+            "guess": "SKATE"
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 5
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "RAIL"
+          },
+          {
+            "word": "2A",
+            "guess": "BAND"
+          },
+          {
+            "word": "3D",
+            "guess": "DIVER"
+          },
+          {
+            "word": "6A",
+            "guess": "TROUPE"
+          },
+          {
+            "word": "4D",
+            "guess": "SKATE"
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "RAIL"
+          },
+          {
+            "word": "2A",
+            "guess": "BAND"
+          },
+          {
+            "word": "3D",
+            "guess": "DIVER"
+          },
+          {
+            "word": "6A",
+            "guess": "TROUPE"
+          },
+          {
+            "word": "4D",
+            "guess": "SKATE"
+          },
+          {
+            "word": "7A",
+            "guess": "DOCK"
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      }
+    ]
+  },
+  {
+    "round": 4,
+    "date": "2026-12-27",
+    "scores": {
+      "sports_fan": 6,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 5
+    },
+    "before": {
+      "headline/specialty": 0.957143,
+      "headline/outside": 0.985366,
+      "detail/specialty": 0.85,
+      "detail/outside": 0.066667
+    },
+    "observed_success_failure": {
+      "headline/specialty": [
+        3,
+        0
+      ],
+      "headline/outside": [
+        12,
+        0
+      ],
+      "detail/specialty": [
+        1,
+        0
+      ],
+      "detail/outside": [
+        0,
+        8
+      ]
+    },
+    "after": {
+      "headline/specialty": 0.964706,
+      "headline/outside": 0.988679,
+      "detail/specialty": 0.88,
+      "detail/outside": 0.048276
+    },
+    "headline_entries": 5,
+    "words": [
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 2,
+        "answer": "SLING",
+        "clue": "Islanders rescue a stranded seal at low tide — Wardens used a canvas ___ for the lift.",
+        "topic": "other",
+        "source": {
+          "title": "Islanders rescue a stranded seal at low tide",
+          "url": "https://example.invalid/2026-12-27/7",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 4,
+        "answer": "MURAL",
+        "clue": "Gallery opens a ___ painted by apprentices",
+        "topic": "entertainment",
+        "source": {
+          "title": "Gallery opens a mural painted by apprentices",
+          "url": "https://example.invalid/2026-12-27/3",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "3A",
+        "direction": "across",
+        "row": 3,
+        "col": 1,
+        "answer": "DIARY",
+        "clue": "Archive buys a weaver's loom at auction — The original owner tucked a ___ inside its frame.",
+        "topic": "other",
+        "source": {
+          "title": "Archive buys a weaver's loom at auction",
+          "url": "https://example.invalid/2026-12-27/8",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 4,
+        "col": 6,
+        "answer": "BOWLER",
+        "clue": "Eastgate ___ takes five wickets before lunch",
+        "topic": "sports",
+        "source": {
+          "title": "Eastgate bowler takes five wickets before lunch",
+          "url": "https://example.invalid/2026-12-27/1",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 5,
+        "col": 4,
+        "answer": "LOOM",
+        "clue": "Archive buys a weaver's ___ at auction",
+        "topic": "other",
+        "source": {
+          "title": "Archive buys a weaver's loom at auction",
+          "url": "https://example.invalid/2026-12-27/8",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "6D",
+        "direction": "down",
+        "row": 6,
+        "col": 9,
+        "answer": "SEAL",
+        "clue": "Islanders rescue a stranded ___ at low tide",
+        "topic": "other",
+        "source": {
+          "title": "Islanders rescue a stranded seal at low tide",
+          "url": "https://example.invalid/2026-12-27/7",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 7,
+        "col": 5,
+        "answer": "BLADE",
+        "clue": "City skater qualifies for the winter final — A late change of ___ helped on the soft ice.",
+        "topic": "sports",
+        "source": {
+          "title": "City skater qualifies for the winter final",
+          "url": "https://example.invalid/2026-12-27/2",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "8A",
+        "direction": "across",
+        "row": 9,
+        "col": 1,
+        "answer": "SKATER",
+        "clue": "City ___ qualifies for the winter final",
+        "topic": "sports",
+        "source": {
+          "title": "City skater qualifies for the winter final",
+          "url": "https://example.invalid/2026-12-27/2",
+          "published_date": "2026-12-27"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "MURAL"
+          },
+          {
+            "word": "5A",
+            "guess": "LOOM"
+          },
+          {
+            "word": "4D",
+            "guess": "BOWLER"
+          },
+          {
+            "word": "8A",
+            "guess": "SKATER"
+          },
+          {
+            "word": "6D",
+            "guess": "SEAL"
+          },
+          {
+            "word": "7A",
+            "guess": "BLADE"
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "3A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "MURAL"
+          },
+          {
+            "word": "5A",
+            "guess": "LOOM"
+          },
+          {
+            "word": "4D",
+            "guess": "BOWLER"
+          },
+          {
+            "word": "8A",
+            "guess": "SKATER"
+          },
+          {
+            "word": "6D",
+            "guess": "SEAL"
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "3A",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "MURAL"
+          },
+          {
+            "word": "5A",
+            "guess": "LOOM"
+          },
+          {
+            "word": "4D",
+            "guess": "BOWLER"
+          },
+          {
+            "word": "8A",
+            "guess": "SKATER"
+          },
+          {
+            "word": "6D",
+            "guess": "SEAL"
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "3A",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      }
+    ]
+  },
+  {
+    "round": 5,
+    "date": "2026-12-28",
+    "scores": {
+      "sports_fan": 6,
+      "entertainment_fan": 5,
+      "current_affairs_fan": 6
+    },
+    "before": {
+      "headline/specialty": 0.964706,
+      "headline/outside": 0.988679,
+      "detail/specialty": 0.88,
+      "detail/outside": 0.048276
+    },
+    "observed_success_failure": {
+      "headline/specialty": [
+        4,
+        0
+      ],
+      "headline/outside": [
+        11,
+        0
+      ],
+      "detail/specialty": [
+        2,
+        0
+      ],
+      "detail/outside": [
+        0,
+        7
+      ]
+    },
+    "after": {
+      "headline/specialty": 0.971429,
+      "headline/outside": 0.990625,
+      "detail/specialty": 0.914286,
+      "detail/outside": 0.038889
+    },
+    "headline_entries": 5,
+    "words": [
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 2,
+        "answer": "LENS",
+        "clue": "Observatory tracks an icy comet at dawn — Visitors watched its tail through a violet ___.",
+        "topic": "other",
+        "source": {
+          "title": "Observatory tracks an icy comet at dawn",
+          "url": "https://example.invalid/2026-12-28/8",
+          "published_date": "2026-12-28"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 4,
+        "answer": "QUARTET",
+        "clue": "Jazz ___ packs the old sorting office",
+        "topic": "entertainment",
+        "source": {
+          "title": "Jazz quartet packs the old sorting office",
+          "url": "https://example.invalid/2026-12-28/4",
+          "published_date": "2026-12-28"
+        }
+      },
+      {
+        "id": "3A",
+        "direction": "across",
+        "row": 2,
+        "col": 6,
+        "answer": "RAMP",
+        "clue": "School sprinter breaks the indoor record — The runner trained on a disused goods ___.",
+        "topic": "sports",
+        "source": {
+          "title": "School sprinter breaks the indoor record",
+          "url": "https://example.invalid/2026-12-28/1",
+          "published_date": "2026-12-28"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 2,
+        "col": 6,
+        "answer": "RINK",
+        "clue": "County opens its first public ___",
+        "topic": "sports",
+        "source": {
+          "title": "County opens its first public rink",
+          "url": "https://example.invalid/2026-12-28/2",
+          "published_date": "2026-12-28"
+        }
+      },
+      {
+        "id": "4A",
+        "direction": "across",
+        "row": 4,
+        "col": 2,
+        "answer": "SPRINTER",
+        "clue": "School ___ breaks the indoor record",
+        "topic": "sports",
+        "source": {
+          "title": "School sprinter breaks the indoor record",
+          "url": "https://example.invalid/2026-12-28/1",
+          "published_date": "2026-12-28"
+        }
+      },
+      {
+        "id": "5D",
+        "direction": "down",
+        "row": 4,
+        "col": 9,
+        "answer": "RENT",
+        "clue": "Council sets a cap on market ___",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Council sets a cap on market rent",
+          "url": "https://example.invalid/2026-12-28/5",
+          "published_date": "2026-12-28"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 6,
+        "col": 1,
+        "answer": "COMET",
+        "clue": "Observatory tracks an icy ___ at dawn",
+        "topic": "other",
+        "source": {
+          "title": "Observatory tracks an icy comet at dawn",
+          "url": "https://example.invalid/2026-12-28/8",
+          "published_date": "2026-12-28"
+        }
+      },
+      {
+        "id": "6D",
+        "direction": "down",
+        "row": 6,
+        "col": 1,
+        "answer": "CELL",
+        "clue": "Station installs a solar array above the platform — A wall display tracks the power in each ___.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Station installs a solar array above the platform",
+          "url": "https://example.invalid/2026-12-28/6",
+          "published_date": "2026-12-28"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "QUARTET"
+          },
+          {
+            "word": "4A",
+            "guess": "SPRINTER"
+          },
+          {
+            "word": "6A",
+            "guess": "COMET"
+          },
+          {
+            "word": "3D",
+            "guess": "RINK"
+          },
+          {
+            "word": "5D",
+            "guess": "RENT"
+          },
+          {
+            "word": "3A",
+            "guess": "RAMP"
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "6D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "QUARTET"
+          },
+          {
+            "word": "4A",
+            "guess": "SPRINTER"
+          },
+          {
+            "word": "6A",
+            "guess": "COMET"
+          },
+          {
+            "word": "3D",
+            "guess": "RINK"
+          },
+          {
+            "word": "5D",
+            "guess": "RENT"
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "3A",
+            "guess": ""
+          },
+          {
+            "word": "6D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "QUARTET"
+          },
+          {
+            "word": "4A",
+            "guess": "SPRINTER"
+          },
+          {
+            "word": "6A",
+            "guess": "COMET"
+          },
+          {
+            "word": "3D",
+            "guess": "RINK"
+          },
+          {
+            "word": "5D",
+            "guess": "RENT"
+          },
+          {
+            "word": "6D",
+            "guess": "CELL"
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "3A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      }
+    ]
+  }
+]

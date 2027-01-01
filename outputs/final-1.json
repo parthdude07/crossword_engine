@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-29",
+  "grid": [
+    "KEEPER###",
+    "#####OAR#",
+    "BALLET###",
+    "#L###O#R#",
+    "#D#MIRROR",
+    "#E#####W#",
+    "DRUM###E#",
+    "#######R#",
+    "#######S#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "KEEPER",
+      "clue": "Cricket ___ seals the county semifinal",
+      "topic": "sports",
+      "source": {
+        "title": "Cricket keeper seals the county semifinal",
+        "url": "https://example.invalid/2026-12-29/1",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "ROTOR",
+      "clue": "Engineers fit a tidal ___ beneath the quay",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Engineers fit a tidal rotor beneath the quay",
+        "url": "https://example.invalid/2026-12-29/6",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 6,
+      "answer": "OAR",
+      "clue": "Harbour rowers win the floodlit sprint — The crew repaired a cracked ___ before the start.",
+      "topic": "sports",
+      "source": {
+        "title": "Harbour rowers win the floodlit sprint",
+        "url": "https://example.invalid/2026-12-29/2",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "BALLET",
+      "clue": "Children's ___ takes over the ferry hall",
+      "topic": "entertainment",
+      "source": {
+        "title": "Children's ballet takes over the ferry hall",
+        "url": "https://example.invalid/2026-12-29/3",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "ALDER",
+      "clue": "Keepers welcome a young heron to the reserve — The bird built its first nest in a leaning ___.",
+      "topic": "other",
+      "source": {
+        "title": "Keepers welcome a young heron to the reserve",
+        "url": "https://example.invalid/2026-12-29/8",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "ROWERS",
+      "clue": "Harbour ___ win the floodlit sprint",
+      "topic": "sports",
+      "source": {
+        "title": "Harbour rowers win the floodlit sprint",
+        "url": "https://example.invalid/2026-12-29/2",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "MIRROR",
+      "clue": "Dig uncovers a bronze ___ beside the baths",
+      "topic": "other",
+      "source": {
+        "title": "Dig uncovers a bronze mirror beside the baths",
+        "url": "https://example.invalid/2026-12-29/7",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "DRUM",
+      "clue": "Folk singer headlines the lantern parade — The encore pairs her voice with a hand ___.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Folk singer headlines the lantern parade",
+        "url": "https://example.invalid/2026-12-29/4",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KEEPER"
+        },
+        {
+          "word": "2D",
+          "guess": "ROTOR"
+        },
+        {
+          "word": "4A",
+          "guess": "BALLET"
+        },
+        {
+          "word": "7A",
+          "guess": "MIRROR"
+        },
+        {
+          "word": "6D",
+          "guess": "ROWERS"
+        },
+        {
+          "word": "3A",
+          "guess": "OAR"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KEEPER"
+        },
+        {
+          "word": "2D",
+          "guess": "ROTOR"
+        },
+        {
+          "word": "4A",
+          "guess": "BALLET"
+        },
+        {
+          "word": "7A",
+          "guess": "MIRROR"
+        },
+        {
+          "word": "6D",
+          "guess": "ROWERS"
+        },
+        {
+          "word": "8A",
+          "guess": "DRUM"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KEEPER"
+        },
+        {
+          "word": "2D",
+          "guess": "ROTOR"
+        },
+        {
+          "word": "4A",
+          "guess": "BALLET"
+        },
+        {
+          "word": "7A",
+          "guess": "MIRROR"
+        },
+        {
+          "word": "6D",
+          "guess": "ROWERS"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

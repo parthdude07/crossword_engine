@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-30",
+  "grid": [
+    "#HIDE####",
+    "#A#######",
+    "#R#F###K#",
+    "SERIAL#I#",
+    "###N###T#",
+    "###ARCHER",
+    "###L#A##I",
+    "#####R##N",
+    "#####D##G"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "HIDE",
+      "clue": "Hill farm opens a public ___ for birdwatchers",
+      "topic": "other",
+      "source": {
+        "title": "Hill farm opens a public hide for birdwatchers",
+        "url": "https://example.invalid/2026-12-30/8",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "HARE",
+      "clue": "Restorers lift a Roman tile from the riverbank — The pattern shows a fox chasing a ___.",
+      "topic": "other",
+      "source": {
+        "title": "Restorers lift a Roman tile from the riverbank",
+        "url": "https://example.invalid/2026-12-30/7",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "FINAL",
+      "clue": "United reach the ___ after a shootout",
+      "topic": "sports",
+      "source": {
+        "title": "United reach the final after a shootout",
+        "url": "https://example.invalid/2026-12-30/2",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "KITE",
+      "clue": "Hill farm opens a public hide for birdwatchers — Visitors spotted a hunting ___ on opening day.",
+      "topic": "other",
+      "source": {
+        "title": "Hill farm opens a public hide for birdwatchers",
+        "url": "https://example.invalid/2026-12-30/8",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "SERIAL",
+      "clue": "Radio ___ returns with a harbour mystery",
+      "topic": "entertainment",
+      "source": {
+        "title": "Radio serial returns with a harbour mystery",
+        "url": "https://example.invalid/2026-12-30/3",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 6,
+      "col": 4,
+      "answer": "ARCHER",
+      "clue": "City ___ tops the junior rankings",
+      "topic": "sports",
+      "source": {
+        "title": "City archer tops the junior rankings",
+        "url": "https://example.invalid/2026-12-30/1",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 6,
+      "answer": "CARD",
+      "clue": "Town tests a single travel ___ on buses",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Town tests a single travel card on buses",
+        "url": "https://example.invalid/2026-12-30/5",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 9,
+      "answer": "RING",
+      "clue": "City archer tops the junior rankings — The final arrow split a yellow ___.",
+      "topic": "sports",
+      "source": {
+        "title": "City archer tops the junior rankings",
+        "url": "https://example.invalid/2026-12-30/1",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "HIDE"
+        },
+        {
+          "word": "2D",
+          "guess": "FINAL"
+        },
+        {
+          "word": "4A",
+          "guess": "SERIAL"
+        },
+        {
+          "word": "5A",
+          "guess": "ARCHER"
+        },
+        {
+          "word": "6D",
+          "guess": "CARD"
+        },
+        {
+          "word": "7D",
+          "guess": "RING"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "HIDE"
+        },
+        {
+          "word": "2D",
+          "guess": "FINAL"
+        },
+        {
+          "word": "4A",
+          "guess": "SERIAL"
+        },
+        {
+          "word": "5A",
+          "guess": "ARCHER"
+        },
+        {
+          "word": "6D",
+          "guess": "CARD"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "HIDE"
+        },
+        {
+          "word": "2D",
+          "guess": "FINAL"
+        },
+        {
+          "word": "4A",
+          "guess": "SERIAL"
+        },
+        {
+          "word": "5A",
+          "guess": "ARCHER"
+        },
+        {
+          "word": "6D",
+          "guess": "CARD"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

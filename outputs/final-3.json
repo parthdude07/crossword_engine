@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-31",
+  "grid": [
+    "####SLATE",
+    "########L",
+    "#####CODE",
+    "#####R##V",
+    "H##S#E##E",
+    "ORCHID##N",
+    "O##A#I###",
+    "K##R#TRAY",
+    "###K#####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "SLATE",
+      "clue": "Studio opens its winter ___ with an island comedy",
+      "topic": "entertainment",
+      "source": {
+        "title": "Studio opens its winter slate with an island comedy",
+        "url": "https://example.invalid/2026-12-31/3",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "ELEVEN",
+      "clue": "Village ___ lifts the winter cricket cup",
+      "topic": "sports",
+      "source": {
+        "title": "Village eleven lifts the winter cricket cup",
+        "url": "https://example.invalid/2026-12-31/1",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 6,
+      "answer": "CODE",
+      "clue": "Town pilots a repair credit for broken appliances — Residents redeem the voucher with a till ___.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Town pilots a repair credit for broken appliances",
+        "url": "https://example.invalid/2026-12-31/5",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "CREDIT",
+      "clue": "Town pilots a repair ___ for broken appliances",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Town pilots a repair credit for broken appliances",
+        "url": "https://example.invalid/2026-12-31/5",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "HOOK",
+      "clue": "Local boxer claims a junior title on points — A quick left ___ decided the final round.",
+      "topic": "sports",
+      "source": {
+        "title": "Local boxer claims a junior title on points",
+        "url": "https://example.invalid/2026-12-31/2",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 4,
+      "answer": "SHARK",
+      "clue": "Museum identifies a fossil ___ from the quarry",
+      "topic": "other",
+      "source": {
+        "title": "Museum identifies a fossil shark from the quarry",
+        "url": "https://example.invalid/2026-12-31/7",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "ORCHID",
+      "clue": "Botanic garden rescues a rare ___ from a building site",
+      "topic": "other",
+      "source": {
+        "title": "Botanic garden rescues a rare orchid from a building site",
+        "url": "https://example.invalid/2026-12-31/8",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 6,
+      "answer": "TRAY",
+      "clue": "Botanic garden rescues a rare orchid from a building site — A padded ___ protected the roots in transit.",
+      "topic": "other",
+      "source": {
+        "title": "Botanic garden rescues a rare orchid from a building site",
+        "url": "https://example.invalid/2026-12-31/8",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SLATE"
+        },
+        {
+          "word": "2D",
+          "guess": "ELEVEN"
+        },
+        {
+          "word": "3D",
+          "guess": "CREDIT"
+        },
+        {
+          "word": "6A",
+          "guess": "ORCHID"
+        },
+        {
+          "word": "5D",
+          "guess": "SHARK"
+        },
+        {
+          "word": "4D",
+          "guess": "HOOK"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SLATE"
+        },
+        {
+          "word": "2D",
+          "guess": "ELEVEN"
+        },
+        {
+          "word": "3D",
+          "guess": "CREDIT"
+        },
+        {
+          "word": "6A",
+          "guess": "ORCHID"
+        },
+        {
+          "word": "5D",
+          "guess": "SHARK"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SLATE"
+        },
+        {
+          "word": "2D",
+          "guess": "ELEVEN"
+        },
+        {
+          "word": "3D",
+          "guess": "CREDIT"
+        },
+        {
+          "word": "6A",
+          "guess": "ORCHID"
+        },
+        {
+          "word": "5D",
+          "guess": "SHARK"
+        },
+        {
+          "word": "3A",
+          "guess": "CODE"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}
