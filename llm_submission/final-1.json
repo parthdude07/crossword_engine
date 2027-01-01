@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-29",
+  "grid": [
+    "B##N####T",
+    "A#BOOED#E",
+    "L##T####N",
+    "A#LICENCE",
+    "N##C####O",
+    "COVENTRY#",
+    "E####U###",
+    "#FORTRESS",
+    "#####F###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "BALANCE",
+      "clue": "The spending is intended to ___ supply and demand on the electricity network.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Great Britain’s grid operator to spend almost £5bn to keep lights on in 2026",
+        "url": "https://www.theguardian.com/business/2026/dec/29/great-britain-energy-operator-neso-spend-5bn-rebalance-grid",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "NOTICE",
+      "clue": "Poundstretcher puts administrators on ___, with 3,000 jobs at risk",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
+        "url": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "TENEO",
+      "clue": "Advisers at ___ had sought a buyer.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
+        "url": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "BOOED",
+      "clue": "Wesley Fofana apologises to Chelsea fans after being ___ over interview",
+      "topic": "sports",
+      "source": {
+        "title": "Wesley Fofana apologises to Chelsea fans after being booed over interview",
+        "url": "https://www.theguardian.com/football/2026/dec/29/wesley-fofana-apologises-to-chelsea-fans-interview",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "LICENCE",
+      "clue": "Elsinore’s invented reconciliation between Ian Charleson and Derek Jarman is an abuse of artistic ___",
+      "topic": "entertainment",
+      "source": {
+        "title": "Elsinore’s invented reconciliation between Ian Charleson and Derek Jarman is an abuse of artistic licence",
+        "url": "https://www.theguardian.com/film/2026/dec/29/elsinore-biopics-derek-jarman-hiv",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "COVENTRY",
+      "clue": "Supporters jeered Fofana at ___ after his remarks about a missed penalty.",
+      "topic": "sports",
+      "source": {
+        "title": "Wesley Fofana apologises to Chelsea fans after being booed over interview",
+        "url": "https://www.theguardian.com/football/2026/dec/29/wesley-fofana-apologises-to-chelsea-fans-interview",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 6,
+      "answer": "TURF",
+      "clue": "Leeds ended Hull’s unbeaten home run while Burnley won at ___ Moor.",
+      "topic": "sports",
+      "source": {
+        "title": "Tottenham 1-1 Brighton, Hull 0-5 Leeds, Championship and more: clockwatch",
+        "url": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "FORTRESS",
+      "clue": "___ owns the discount chain.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
+        "url": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "NOTICE"
+        },
+        {
+          "word": "4A",
+          "guess": "BOOED"
+        },
+        {
+          "word": "6A",
+          "guess": "COVENTRY"
+        },
+        {
+          "word": "7D",
+          "guess": "TURF"
+        },
+        {
+          "word": "5A",
+          "guess": "LICENCE"
+        },
+        {
+          "word": "3D",
+          "guess": "AFTER"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "NOTICE"
+        },
+        {
+          "word": "4A",
+          "guess": "BOOED"
+        },
+        {
+          "word": "5A",
+          "guess": "LICENCE"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BALANCE"
+        },
+        {
+          "word": "2D",
+          "guess": "NOTICE"
+        },
+        {
+          "word": "4A",
+          "guess": "BOOED"
+        },
+        {
+          "word": "3D",
+          "guess": "TENEO"
+        },
+        {
+          "word": "5A",
+          "guess": "LICENCE"
+        },
+        {
+          "word": "8A",
+          "guess": "FORTRESS"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

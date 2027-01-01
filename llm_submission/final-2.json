@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-30",
+  "grid": [
+    "###M##F##",
+    "###INVITE",
+    "#C#N##G##",
+    "#O#C##H##",
+    "RATES#T##",
+    "#C#######",
+    "#H##RUN##",
+    "#E##E####",
+    "#SPIDER##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "MINCE",
+      "clue": "Shoppers bought thirty million ___ pies.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Aldi’s takings in run-up to Christmas flatline despite record 65m transactions",
+        "url": "https://www.theguardian.com/business/2026/dec/30/aldi-christmas-earnings-flatline-record-transactions",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "FIGHT",
+      "clue": "Aaron Ramsey confirmed as Bristol City head coach with club in relegation ___",
+      "topic": "sports",
+      "source": {
+        "title": "Aaron Ramsey confirmed as Bristol City head coach with club in relegation fight",
+        "url": "https://www.theguardian.com/football/2026/dec/30/aaron-ramsey-appointed-bristol-city-head-coach-oxford-united",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "INVITE",
+      "clue": "The novelist had criticised Rogen’s character in The ___.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+        "url": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "COACHES",
+      "clue": "Ramsey left Oxford and brought ___ Tom Hutton and Chris Gunter to Bristol.",
+      "topic": "sports",
+      "source": {
+        "title": "Aaron Ramsey confirmed as Bristol City head coach with club in relegation fight",
+        "url": "https://www.theguardian.com/football/2026/dec/30/aaron-ramsey-appointed-bristol-city-head-coach-oxford-united",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "RATES",
+      "clue": "December minutes showed broad support for raising ___ again to curb inflation.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+        "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "RUN",
+      "clue": "Aldi’s takings in ___-up to Christmas flatline despite record 65m transactions",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Aldi’s takings in run-up to Christmas flatline despite record 65m transactions",
+        "url": "https://www.theguardian.com/business/2026/dec/30/aldi-christmas-earnings-flatline-record-transactions",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 7,
+      "col": 5,
+      "answer": "RED",
+      "clue": "Aldershot Town sack player after second ___ card in a month for wild tackles",
+      "topic": "sports",
+      "source": {
+        "title": "Aldershot Town sack player after second red card in a month for wild tackles",
+        "url": "https://www.theguardian.com/football/2026/dec/30/aldershot-town-sack-tyrese-dyce-second-red-card-in-month",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "SPIDER",
+      "clue": "___-Man helped draw summer audiences.",
+      "topic": "entertainment",
+      "source": {
+        "title": "UK cinema is set to top £1bn at the box office – but has it really bounced back?",
+        "url": "https://www.theguardian.com/film/2026/dec/30/uk-cinema-box-office-boom-revenue",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "COACHES"
+        },
+        {
+          "word": "6A",
+          "guess": "RUN"
+        },
+        {
+          "word": "6D",
+          "guess": "RED"
+        },
+        {
+          "word": "2D",
+          "guess": "FIGHT"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "RUN"
+        },
+        {
+          "word": "6D",
+          "guess": "RED"
+        },
+        {
+          "word": "7A",
+          "guess": "SPIDER"
+        },
+        {
+          "word": "2D",
+          "guess": "FIGHT"
+        },
+        {
+          "word": "3A",
+          "guess": "INVITE"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MINCE"
+        },
+        {
+          "word": "5A",
+          "guess": "RATES"
+        },
+        {
+          "word": "6A",
+          "guess": "RUN"
+        },
+        {
+          "word": "6D",
+          "guess": "RED"
+        },
+        {
+          "word": "2D",
+          "guess": "FIGHT"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

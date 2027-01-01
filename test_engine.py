@@ -38,3 +38,47 @@ class EngineTests(unittest.TestCase):
     def test_wrong_edition_rejected(self):
         with self.assertRaisesRegex(ValueError, "Mixed publication dates"):
             pool(edition(0, date(2027,1,1)), "2027-01-01")
+
+
+class GroundedCreatorTests(unittest.TestCase):
+    def test_generation_requires_a_source_span_and_one_whole_word(self):
+        from llm_creator import grounded
+        article = {"title":"Rovers win the shield", "body":"A corner decided the final."}
+        proposals = [
+            ("SHIELD", "Rovers win the ___"),
+            ("TROPHY", "Rovers win the ___"),
+            ("COR", "A ___ner decided the final."),
+            ("CORNER", "A clever ___ decided the final."),
+            ("FINAL", "A ___ decided the ___."),
+            ("CORNER", "A ___ decided the final."),
+        ]
+        accepted = grounded({"entries":[dict(answer=w,clue=c) for w,c in proposals]},article)
+        self.assertEqual(set(accepted), {"SHIELD","CORNER"})
+
+    def test_model_controls_clues_and_cache_prevents_second_call(self):
+        import io
+        import json
+        from pathlib import Path
+        from tempfile import TemporaryDirectory
+        from unittest.mock import patch
+        from llm_creator import OllamaCreator
+        article = edition(0,date(2027,1,1))[0]
+        clue = "Harbour ___ squad sets a school record"
+        reply = {"entries":[{"answer":"RELAY","clue":clue}]}
+        response = json.dumps({"message":{"content":json.dumps(reply)}}).encode()
+        with TemporaryDirectory() as folder, patch("llm_creator.urlopen",return_value=io.BytesIO(response)) as send:
+            model = OllamaCreator("local-test", Path(folder))
+            cards = pool([article], article["published_date"], model)
+            self.assertEqual(list(cards), ["RELAY"])
+            self.assertEqual(cards["RELAY"]["clue"], clue)
+            self.assertEqual(pool([article], article["published_date"], model), cards)
+            send.assert_called_once()
+
+    def test_source_repair_preserves_model_answer_and_rejects_invented_answers(self):
+        from llm_creator import grounded
+        article = dict(title="Rovers win the shield", body="A corner decided the final.")
+        result = grounded({"entries":[{"answer":"CORNER","clue":"Made-up text ___"},
+                                      {"answer":"BATON","clue":"Entirely fictional ___"}]},article,repair=True)
+        self.assertEqual(list(result), ["CORNER"])
+        self.assertEqual(result["CORNER"]["clue"], "A ___ decided the final.")
+        self.assertEqual(result["CORNER"]["clue_origin"], "source_repair")

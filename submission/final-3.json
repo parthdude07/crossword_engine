@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-31",
+  "grid": [
+    "######V##",
+    "##WORRIES",
+    "######E#H",
+    "#JACKET#I",
+    "####I#N#F",
+    "#C##O#A#T",
+    "#A##S#M##",
+    "CRACK####",
+    "####STOOD"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "VIETNAM",
+      "clue": "Novelist Gustav Hasford disputed his screenwriting credit on the ___ film.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Letters reveal feud between Stanley Kubrick and Full Metal Jacket writer",
+        "url": "https://www.theguardian.com/film/2026/dec/31/stanley-kubrick-feud-full-metal-jacket-writer-gustav-hasford-letters",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "WORRIES",
+      "clue": "Lawmakers cited ___ about jobs and security.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+        "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "SHIFT",
+      "clue": "Moth is among the brands benefiting from the ___ toward ready-mixed drinks.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Crack open a tinnie! Canned cocktail and premixed drink sales leap 28%",
+        "url": "https://www.theguardian.com/business/2026/dec/31/canned-cocktail-tins-premixed-drinks-sales-leap-2026",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "JACKET",
+      "clue": "Letters reveal feud between Stanley Kubrick and Full Metal ___ writer",
+      "topic": "entertainment",
+      "source": {
+        "title": "Letters reveal feud between Stanley Kubrick and Full Metal Jacket writer",
+        "url": "https://www.theguardian.com/film/2026/dec/31/stanley-kubrick-feud-full-metal-jacket-writer-gustav-hasford-letters",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "KIOSKS",
+      "clue": "BT intends to preserve its remaining ___, including those serving areas with poor mobile reception.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
+        "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 2,
+      "answer": "CAR",
+      "clue": "Trump signs bill banning Chinese ___ sales in US until at least 2042",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+        "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "CRACK",
+      "clue": "___ open a tinnie! Canned cocktail and premixed drink sales leap 28%",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Crack open a tinnie! Canned cocktail and premixed drink sales leap 28%",
+        "url": "https://www.theguardian.com/business/2026/dec/31/canned-cocktail-tins-premixed-drinks-sales-leap-2026",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "STOOD",
+      "clue": "The club’s women ___ third in their division at the season’s midpoint.",
+      "topic": "sports",
+      "source": {
+        "title": "Title-chasing Stoke City rule out promotion to WSL2 under billionaire owner",
+        "url": "https://www.theguardian.com/football/2026/dec/31/stoke-rule-out-promotion-womens-team-wsl2-billionaire-owner",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "JACKET"
+        },
+        {
+          "word": "6D",
+          "guess": "CAR"
+        },
+        {
+          "word": "8A",
+          "guess": "STOOD"
+        },
+        {
+          "word": "7A",
+          "guess": "CRACK"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "VIETNAM"
+        },
+        {
+          "word": "4A",
+          "guess": "JACKET"
+        },
+        {
+          "word": "6D",
+          "guess": "CAR"
+        },
+        {
+          "word": "7A",
+          "guess": "CRACK"
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2A",
+          "guess": "WORRIES"
+        },
+        {
+          "word": "3D",
+          "guess": "SHIFT"
+        },
+        {
+          "word": "4A",
+          "guess": "JACKET"
+        },
+        {
+          "word": "5D",
+          "guess": "KIOSKS"
+        },
+        {
+          "word": "6D",
+          "guess": "CAR"
+        },
+        {
+          "word": "7A",
+          "guess": "CRACK"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

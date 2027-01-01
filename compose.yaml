@@ -12,3 +12,12 @@ services:
       - "${BIND_ADDRESS:-127.0.0.1}:${WEB_PORT:-8080}:8080"
     volumes:
       - ./outputs:/app/outputs:ro
+  web-llm:
+    profiles: ["llm"]
+    build: .
+    network_mode: host
+    entrypoint: ["python", "serve.py", "--port", "${LLM_WEB_PORT:-8081}", "--llm-model", "${CROSSWORD_MODEL:-qwen2.5:3b}"]
+    environment:
+      CROSSWORD_OLLAMA_URL: "${CROSSWORD_OLLAMA_URL:-http://127.0.0.1:11434}"
+    volumes:
+      - ./llm_submission:/app/outputs:ro

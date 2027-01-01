@@ -51,6 +51,7 @@ async function loadEdition() {
   const [puzzle, replays] = await Promise.all([api("/api/puzzle/"+id), api("/api/replay/"+id)]);
   if (token !== state.loading) return;
   state.puzzle = puzzle;
+  $("fixture").textContent = id.startsWith("upload-") ? "UPLOADED NEWS" : state.editionLabel;
   state.replays = replays;
   state.step = 0;
   if (!games.has(id)) games.set(id, {events:[], current:puzzle.slots[0].id, pending:false});
@@ -232,7 +233,7 @@ function tab(log) {
 $("deskTab").onclick=()=>tab(false); $("logTab").onclick=()=>tab(true);
 async function init() {
   const listing=await api("/api/editions");
-  $("fixture").textContent=listing.mode==="synthetic"?"MOCK NEWS EDITIONS":"NEWS EDITIONS";
+  state.editionLabel=listing.mode==="synthetic"?"MOCK NEWS EDITIONS":"NEWS EDITIONS";
   for (const e of listing.editions) {
     const date=new Date(e.date+"T12:00:00Z");
     $("edition").add(new Option(date.toLocaleDateString("en-US",{month:"long",day:"numeric",year:"numeric",timeZone:"UTC"}),e.id));
@@ -240,3 +241,53 @@ async function init() {
   await loadEdition();
 }
 init().catch(fail);
+
+const uploadDialog = $("uploadDialog");
+$("openUpload").onclick = () => {
+  stop();
+  draw();
+  if (!$("newsDate").value) {
+    const now = new Date();
+    now.setMinutes(now.getMinutes()-now.getTimezoneOffset());
+    $("newsDate").value = now.toISOString().slice(0,10);
+  }
+  uploadDialog.showModal();
+};
+$("closeUpload").onclick = () => uploadDialog.close();
+$("newsFile").onchange = async () => {
+  const file = $("newsFile").files[0];
+  if (!file) return;
+  try {
+    if (file.size > 80000) throw Error("Choose a text file with up to 20,000 characters.");
+    const text = await file.text();
+    if (text.length > 20000) throw Error("The file exceeds 20,000 characters.");
+    $("newsText").value = text;
+    $("uploadMessage").textContent = "";
+  } catch (err) {
+    $("uploadMessage").textContent = err.message;
+  } finally {
+    $("newsFile").value = "";
+  }
+};
+$("uploadForm").onsubmit = async event => {
+  event.preventDefault();
+  if ($("generatePuzzle").disabled) return;
+  $("generatePuzzle").disabled = true;
+  $("uploadMessage").textContent = "Building the grid and running all three players…";
+  try {
+    const data = await api("/api/upload", {
+      method:"POST", headers:{"Content-Type":"application/json"},
+      body:JSON.stringify({text:$("newsText").value, date:$("newsDate").value, topic:$("newsTopic").value})
+    });
+    const count = Array.from($("edition").options).filter(o=>o.value.startsWith("upload-")).length+1;
+    $("edition").add(new Option("Upload "+count+" · "+data.date, data.id));
+    $("edition").value = data.id;
+    await loadEdition();
+    $("uploadMessage").textContent = "";
+    uploadDialog.close();
+  } catch (err) {
+    $("uploadMessage").textContent = err.message;
+  } finally {
+    $("generatePuzzle").disabled = false;
+  }
+};

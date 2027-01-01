@@ -8,7 +8,9 @@ from pathlib import Path
 from check_puzzle import check
 from creator import Creator, pool
 from grid import cells, layouts
+from llm_creator import OllamaCreator
 from mock_news import edition
+from news_text import parse_text
 from player import LIMIT, Slot, choose, tokens
 
 
@@ -95,15 +97,30 @@ The player retrieves matching phrases, uses confirmed letters, and attempts its 
 """
 
 
-def run(submission, folder, news_dir=None, seed=17):
+def read_edition(folder, day):
+    path = folder/f"{day}.json"
+    if path.is_file():
+        return json.loads(path.read_text(encoding="utf8"))
+    plain = folder/f"{day}.txt"
+    if plain.is_file():
+        return parse_text({"text": plain.read_text(encoding="utf-8-sig"), "date": day})
+    raise ValueError(f"Missing news for {day}. Supply {path.name} or {plain.name}.")
+
+
+def run(submission, folder, news_dir=None, seed=17, model=None):
     folder.mkdir(parents=True, exist_ok=True)
     creator, baseline = Creator(), Creator()
     log, evaluation, artifacts = [], [], {}
+    evidence = {}
     for i in range(8):
         day = (submission-timedelta(days=8-i)).isoformat()
-        articles = (json.loads((news_dir/f"{day}.json").read_text(encoding="utf8"))
-                    if news_dir else edition(i, submission))
-        cards = pool(articles, day)
+        articles = read_edition(news_dir, day) if news_dir else edition(i, submission)
+        cards = pool(articles, day, model)
+        if model:
+            evidence[day] = {w:dict(clue=c["clue"], evidence=c["evidence"], clue_origin=c["clue_origin"], source=c["source"])
+                             for w,c in cards.items()}
+        if len(cards) < 8:
+            raise ValueError(f"{day} has fewer than eight usable entries; add more news text.")
         candidates = list(layouts(cards, seed+i))
         if not candidates:
             raise ValueError(f"No eight-word grid found for {day} from {len(cards)} candidates")
@@ -123,14 +140,23 @@ def run(submission, folder, news_dir=None, seed=17):
                                    trained=scores(result)))
             artifacts[name+".json"] = result
     artifacts.update({"improvement_log.json": log, "evaluation.json":
-                      dict(input_mode="annotated files" if news_dir else "synthetic", seed=seed,
+                      dict(input_mode="supplied news" if news_dir else "synthetic", seed=seed,
                            submission_date=submission.isoformat(), days=evaluation)})
+    artifacts["evaluation.json"]["candidate_generator"] = {"method":"ollama","model":model.model} if model else {"method":"offline"}
+    if model:
+        artifacts["candidate_evidence.json"] = evidence
     for name, artifact in artifacts.items():
         write(folder, name, artifact)
     summary = report(evaluation, log)
     if news_dir:
+        summary = summary.replace("The news adapter provides annotated candidate nouns.",
+                                  "The engine uses supplied candidate annotations when available and ranks words from the text otherwise.")
         summary = summary.replace("The bundled editions are fictional and their links are placeholders.",
-                                  "This run used the supplied annotated editions.")
+                                  "Specialists read the supplied article bodies. The bundled real-news experiment uses short factual summaries.")
+    if model:
+        summary = summary.replace("The news adapter provides annotated candidate nouns.", "").replace(
+            "The engine uses supplied candidate annotations when available and ranks words from the text otherwise.", "")
+        summary += f"\nThe candidate generator was Ollama ({model.model}). Every accepted filled clue matched an article passage. Both policies shared the resulting pool. The paired scores measure selection-policy learning with this generator fixed.\n"
     (folder/"report.md").write_text(summary, encoding="utf8")
 
 
@@ -138,7 +164,10 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--submission-date", type=date.fromisoformat, default=date.today())
     parser.add_argument("--output", type=Path, default=Path("outputs"))
-    parser.add_argument("--news-dir", type=Path, help="Eight YYYY-MM-DD.json article lists")
+    parser.add_argument("--news-dir", type=Path, help="Eight dated .txt editions or JSON article lists")
     parser.add_argument("--seed", type=int, default=17)
+    parser.add_argument("--llm-model", help="Installed Ollama model for grounded clue generation")
+    parser.add_argument("--llm-cache", type=Path, default=Path(".llm-cache"))
     args = parser.parse_args()
-    run(args.submission_date, args.output, args.news_dir, args.seed)
+    run(args.submission_date, args.output, args.news_dir, args.seed,
+        OllamaCreator(args.llm_model, args.llm_cache) if args.llm_model else None)

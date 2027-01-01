@@ -1,0 +1,1351 @@
+[
+  {
+    "round": 1,
+    "date": "2026-12-24",
+    "scores": {
+      "sports_fan": 6,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 4
+    },
+    "before": {
+      "headline/specialty": 0.7,
+      "headline/outside": 0.7,
+      "detail/specialty": 0.7,
+      "detail/outside": 0.7
+    },
+    "observed_success_failure": {
+      "headline/specialty": [
+        3,
+        0
+      ],
+      "headline/outside": [
+        6,
+        0
+      ],
+      "detail/specialty": [
+        5,
+        0
+      ],
+      "detail/outside": [
+        0,
+        10
+      ]
+    },
+    "after": {
+      "headline/specialty": 0.88,
+      "headline/outside": 0.925,
+      "detail/specialty": 0.914286,
+      "detail/outside": 0.116667
+    },
+    "headline_entries": 3,
+    "words": [
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 2,
+        "answer": "FTSE",
+        "clue": "The ___ closed Christmas Eve at its highest level in a fortnight.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Santa rally lifts Wall Street after London stock market hits two-week closing high",
+          "url": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
+          "published_date": "2026-12-24"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 4,
+        "answer": "CONTRACT",
+        "clue": "Moyes reaches the end of his ___ this summer.",
+        "topic": "sports",
+        "source": {
+          "title": "David Moyes grapples with dysfunctional club as dark clouds gather at Everton",
+          "url": "https://www.theguardian.com/football/2026/dec/24/david-moyes-everton-premier-league-the-friedkin-group",
+          "published_date": "2026-12-24"
+        }
+      },
+      {
+        "id": "3A",
+        "direction": "across",
+        "row": 2,
+        "col": 2,
+        "answer": "THOUSAND",
+        "clue": "The proposed ground would seat ten ___ spectators.",
+        "topic": "sports",
+        "source": {
+          "title": "Brighton plot landmark women’s stadium with hope that ‘others follow suit’",
+          "url": "https://www.theguardian.com/football/2026/dec/24/brighton-womens-stadium-moving-the-goalposts-newsletter",
+          "published_date": "2026-12-24"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 2,
+        "col": 6,
+        "answer": "SQUAD",
+        "clue": "Everton have the league’s smallest ___.",
+        "topic": "sports",
+        "source": {
+          "title": "David Moyes grapples with dysfunctional club as dark clouds gather at Everton",
+          "url": "https://www.theguardian.com/football/2026/dec/24/david-moyes-everton-premier-league-the-friedkin-group",
+          "published_date": "2026-12-24"
+        }
+      },
+      {
+        "id": "5D",
+        "direction": "down",
+        "row": 4,
+        "col": 9,
+        "answer": "CANCER",
+        "clue": "Norwich appoint Tomasson until end of season after Clement’s ___ diagnosis",
+        "topic": "sports",
+        "source": {
+          "title": "Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis",
+          "url": "https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer",
+          "published_date": "2026-12-24"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 6,
+        "col": 6,
+        "answer": "DAWN",
+        "clue": "Fans celebrated the actor’s return with ___ screenings and a giant paper effigy.",
+        "topic": "entertainment",
+        "source": {
+          "title": "Shah Rukh Khan mania hits India as ‘king of Bollywood’ returns to screens",
+          "url": "https://www.theguardian.com/film/2026/dec/24/shah-rukh-khan-mania-king-bollywood-movie-india",
+          "published_date": "2026-12-24"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 8,
+        "col": 1,
+        "answer": "SUIT",
+        "clue": "Brighton plot landmark women’s stadium with hope that ‘others follow ___’",
+        "topic": "sports",
+        "source": {
+          "title": "Brighton plot landmark women’s stadium with hope that ‘others follow suit’",
+          "url": "https://www.theguardian.com/football/2026/dec/24/brighton-womens-stadium-moving-the-goalposts-newsletter",
+          "published_date": "2026-12-24"
+        }
+      },
+      {
+        "id": "8A",
+        "direction": "across",
+        "row": 9,
+        "col": 5,
+        "answer": "CYBER",
+        "clue": "‘Sixty litres of custard’: Woolworths’ ‘weird’ Christmas Eve bargains after weeks of ___-attack drama",
+        "topic": "current_affairs",
+        "source": {
+          "title": "‘Sixty litres of custard’: Woolworths’ ‘weird’ Christmas Eve bargains after weeks of cyber-attack drama",
+          "url": "https://www.theguardian.com/business/2026/dec/24/sixty-litres-of-custard-woolworths-weird-christmas-eve-bargains-after-weeks-of-cyber-attack-drama",
+          "published_date": "2026-12-24"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "CONTRACT"
+          },
+          {
+            "word": "3A",
+            "guess": "THOUSAND"
+          },
+          {
+            "word": "5D",
+            "guess": "CANCER"
+          },
+          {
+            "word": "8A",
+            "guess": "CYBER"
+          },
+          {
+            "word": "4D",
+            "guess": "SQUAD"
+          },
+          {
+            "word": "7A",
+            "guess": "SUIT"
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "5D",
+            "guess": "CANCER"
+          },
+          {
+            "word": "6A",
+            "guess": "DAWN"
+          },
+          {
+            "word": "8A",
+            "guess": "CYBER"
+          },
+          {
+            "word": "7A",
+            "guess": "SUIT"
+          },
+          {
+            "word": "1D",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "3A",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 4
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "FTSE"
+          },
+          {
+            "word": "5D",
+            "guess": "CANCER"
+          },
+          {
+            "word": "8A",
+            "guess": "CYBER"
+          },
+          {
+            "word": "7A",
+            "guess": "SUIT"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "3A",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 4
+      }
+    ]
+  },
+  {
+    "round": 2,
+    "date": "2026-12-25",
+    "scores": {
+      "sports_fan": 6,
+      "entertainment_fan": 3,
+      "current_affairs_fan": 3
+    },
+    "before": {
+      "headline/specialty": 0.88,
+      "headline/outside": 0.925,
+      "detail/specialty": 0.914286,
+      "detail/outside": 0.116667
+    },
+    "observed_success_failure": {
+      "headline/specialty": [
+        2,
+        0
+      ],
+      "headline/outside": [
+        4,
+        0
+      ],
+      "detail/specialty": [
+        6,
+        0
+      ],
+      "detail/outside": [
+        0,
+        11
+      ]
+    },
+    "after": {
+      "headline/specialty": 0.914286,
+      "headline/outside": 0.95,
+      "detail/specialty": 0.953846,
+      "detail/outside": 0.06087
+    },
+    "headline_entries": 2,
+    "words": [
+      {
+        "id": "1A",
+        "direction": "across",
+        "row": 1,
+        "col": 1,
+        "answer": "SPURS",
+        "clue": "The ___ manager wants transfer funds after a summer of squad rebuilding.",
+        "topic": "sports",
+        "source": {
+          "title": "De Zerbi says Tottenham must spend in January to keep up with competition",
+          "url": "https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 4,
+        "answer": "REFEREE",
+        "clue": "The Charlton keeper remained on the pitch after the ___ abandoned the match.",
+        "topic": "sports",
+        "source": {
+          "title": "How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge",
+          "url": "https://www.theguardian.com/football/2026/dec/25/sam-bartram-christmas-day-football-fog-charlton-chelsea",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 1,
+        "col": 7,
+        "answer": "TENTH",
+        "clue": "The chart result coincides with the ___ anniversary of George Michael’s death.",
+        "topic": "entertainment",
+        "source": {
+          "title": "Wham!’s Last Christmas becomes UK Christmas No 1 for third time",
+          "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 3,
+        "col": 1,
+        "answer": "BOTTOM",
+        "clue": "United in struggle: how Lausanne, another Ineos club, also sit rock ___",
+        "topic": "sports",
+        "source": {
+          "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
+          "url": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 5,
+        "col": 4,
+        "answer": "RIGHT",
+        "clue": "The Hungary captain played at ___-back against Spurs.",
+        "topic": "sports",
+        "source": {
+          "title": "‘No doubt’: Iraola insists Szoboszlai still has a place in Liverpool’s midfield",
+          "url": "https://www.theguardian.com/football/2026/dec/25/dominik-szoboszlai-liverpool-andoni-iraola-position-tactics-midfield",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "6D",
+        "direction": "down",
+        "row": 5,
+        "col": 8,
+        "answer": "THIRD",
+        "clue": "Wham!’s Last Christmas becomes UK Christmas No 1 for ___ time",
+        "topic": "entertainment",
+        "source": {
+          "title": "Wham!’s Last Christmas becomes UK Christmas No 1 for third time",
+          "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 7,
+        "col": 1,
+        "answer": "OWNER",
+        "clue": "Lausanne share an ___ with Manchester United.",
+        "topic": "sports",
+        "source": {
+          "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
+          "url": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
+          "published_date": "2026-12-25"
+        }
+      },
+      {
+        "id": "8A",
+        "direction": "across",
+        "row": 9,
+        "col": 2,
+        "answer": "WEIGHED",
+        "clue": "Asking prices fell sharply in Westminster as inflation ___ on sales.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027",
+          "url": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
+          "published_date": "2026-12-25"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "1A",
+            "guess": "SPURS"
+          },
+          {
+            "word": "2D",
+            "guess": "REFEREE"
+          },
+          {
+            "word": "5A",
+            "guess": "RIGHT"
+          },
+          {
+            "word": "6D",
+            "guess": "THIRD"
+          },
+          {
+            "word": "7A",
+            "guess": "OWNER"
+          },
+          {
+            "word": "4D",
+            "guess": "BOTTOM"
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "8A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "3D",
+            "guess": "TENTH"
+          },
+          {
+            "word": "6D",
+            "guess": "THIRD"
+          },
+          {
+            "word": "4D",
+            "guess": "BOTTOM"
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 3
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "6D",
+            "guess": "THIRD"
+          },
+          {
+            "word": "8A",
+            "guess": "WEIGHED"
+          },
+          {
+            "word": "4D",
+            "guess": "BOTTOM"
+          },
+          {
+            "word": "1A",
+            "guess": ""
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "3D",
+            "guess": ""
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 3
+      }
+    ]
+  },
+  {
+    "round": 3,
+    "date": "2026-12-26",
+    "scores": {
+      "sports_fan": 5,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 5
+    },
+    "before": {
+      "headline/specialty": 0.914286,
+      "headline/outside": 0.95,
+      "detail/specialty": 0.953846,
+      "detail/outside": 0.06087
+    },
+    "observed_success_failure": {
+      "headline/specialty": [
+        3,
+        0
+      ],
+      "headline/outside": [
+        6,
+        0
+      ],
+      "detail/specialty": [
+        5,
+        0
+      ],
+      "detail/outside": [
+        0,
+        10
+      ]
+    },
+    "after": {
+      "headline/specialty": 0.94,
+      "headline/outside": 0.966667,
+      "detail/specialty": 0.966667,
+      "detail/outside": 0.042424
+    },
+    "headline_entries": 3,
+    "words": [
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 9,
+        "answer": "CENTURY",
+        "clue": "Closing the Cologne plant will end a ___ of German car production by Ford.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "‘Into the unknown’: Cologne closure to end 100 years of Ford making cars in Germany",
+          "url": "https://www.theguardian.com/business/2026/dec/26/factory-closure-ford-cologne-niehl-germany",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "2A",
+        "direction": "across",
+        "row": 3,
+        "col": 1,
+        "answer": "DRAW",
+        "clue": "Aluko praised the effort his players put into the ___.",
+        "topic": "sports",
+        "source": {
+          "title": "Aluko proud of ‘fantastic’ players after managerless Ipswich hold Brentford",
+          "url": "https://www.theguardian.com/football/2026/dec/26/ipswich-brentford-premier-league-match-report",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 3,
+        "col": 1,
+        "answer": "DERBY",
+        "clue": "Scottish roundup: Altena free-kick takes Edinburgh ___ spoils as Hearts beat Hibs",
+        "topic": "sports",
+        "source": {
+          "title": "Scottish roundup: Altena free-kick takes Edinburgh derby spoils as Hearts beat Hibs",
+          "url": "https://www.theguardian.com/football/2026/dec/26/scottish-roundup-celtic-motherwell-rangers-aberdeen",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 3,
+        "col": 7,
+        "answer": "HEARTS",
+        "clue": "Scottish roundup: Altena free-kick takes Edinburgh derby spoils as ___ beat Hibs",
+        "topic": "sports",
+        "source": {
+          "title": "Scottish roundup: Altena free-kick takes Edinburgh derby spoils as Hearts beat Hibs",
+          "url": "https://www.theguardian.com/football/2026/dec/26/scottish-roundup-celtic-motherwell-rangers-aberdeen",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "4A",
+        "direction": "across",
+        "row": 4,
+        "col": 5,
+        "answer": "SWEET",
+        "clue": "The savoury drinks offer an alternative to ___ soft drinks.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Pass the brine! Pickle juice drinks prove popular this Christmas",
+          "url": "https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 6,
+        "col": 1,
+        "answer": "BRINE",
+        "clue": "Pass the ___! Pickle juice drinks prove popular this Christmas",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Pass the brine! Pickle juice drinks prove popular this Christmas",
+          "url": "https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "6D",
+        "direction": "down",
+        "row": 6,
+        "col": 5,
+        "answer": "EGAN",
+        "clue": "John ___ cancelled out a header from Alexis Mac Allister.",
+        "topic": "sports",
+        "source": {
+          "title": "Hull City 1-1 Liverpool: Premier League",
+          "url": "https://www.theguardian.com/football/live/2026/dec/26/hull-city-v-liverpool-premier-league-live",
+          "published_date": "2026-12-26"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 8,
+        "col": 2,
+        "answer": "ABRAMS",
+        "clue": "The holiday selection includes Resident Evil, with Austin ___ playing a medical courier.",
+        "topic": "entertainment",
+        "source": {
+          "title": "The ultimate slobbing-out guide: 40 old and new films and TV shows to binge on",
+          "url": "https://www.theguardian.com/film/2026/dec/26/films-tv-for-christmas-holiday-best-2026-family-favourites-classics",
+          "published_date": "2026-12-26"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "DERBY"
+          },
+          {
+            "word": "5A",
+            "guess": "BRINE"
+          },
+          {
+            "word": "6D",
+            "guess": "EGAN"
+          },
+          {
+            "word": "3D",
+            "guess": "HEARTS"
+          },
+          {
+            "word": "2A",
+            "guess": "DRAW"
+          },
+          {
+            "word": "1D",
+            "guess": "UNKNOWN"
+          },
+          {
+            "word": "4A",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 5
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "2D",
+            "guess": "DERBY"
+          },
+          {
+            "word": "5A",
+            "guess": "BRINE"
+          },
+          {
+            "word": "3D",
+            "guess": "HEARTS"
+          },
+          {
+            "word": "7A",
+            "guess": "ABRAMS"
+          },
+          {
+            "word": "1D",
+            "guess": "UNKNOWN"
+          },
+          {
+            "word": "2A",
+            "guess": ""
+          },
+          {
+            "word": "4A",
+            "guess": ""
+          },
+          {
+            "word": "6D",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 4
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "CENTURY"
+          },
+          {
+            "word": "4A",
+            "guess": "SWEET"
+          },
+          {
+            "word": "3D",
+            "guess": "HEARTS"
+          },
+          {
+            "word": "2D",
+            "guess": "DERBY"
+          },
+          {
+            "word": "5A",
+            "guess": "BRINE"
+          },
+          {
+            "word": "2A",
+            "guess": ""
+          },
+          {
+            "word": "6D",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      }
+    ]
+  },
+  {
+    "round": 4,
+    "date": "2026-12-27",
+    "scores": {
+      "sports_fan": 3,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 5
+    },
+    "before": {
+      "headline/specialty": 0.94,
+      "headline/outside": 0.966667,
+      "detail/specialty": 0.966667,
+      "detail/outside": 0.042424
+    },
+    "observed_success_failure": {
+      "headline/specialty": [
+        4,
+        0
+      ],
+      "headline/outside": [
+        4,
+        4
+      ],
+      "detail/specialty": [
+        4,
+        0
+      ],
+      "detail/outside": [
+        0,
+        6
+      ]
+    },
+    "after": {
+      "headline/specialty": 0.957143,
+      "headline/outside": 0.823077,
+      "detail/specialty": 0.972727,
+      "detail/outside": 0.035897
+    },
+    "headline_entries": 4,
+    "words": [
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 1,
+        "answer": "FUTURE",
+        "clue": "Fast track: Eurostar gears up for new ___ with rival Virgin",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Fast track: Eurostar gears up for new future with rival Virgin",
+          "url": "https://www.theguardian.com/business/2026/dec/27/eurostar-virgin-share-london-depot",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "2A",
+        "direction": "across",
+        "row": 1,
+        "col": 4,
+        "answer": "BOXING",
+        "clue": "Almost a tenth fewer people visited shops than on ___ Day a year earlier.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Boxing Day shopper numbers down almost 10% in UK compared with 2025",
+          "url": "https://www.theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 4,
+        "answer": "BOLLYWOOD",
+        "clue": "Scene cut from ___ blockbuster after protests from Hindu nationalists",
+        "topic": "entertainment",
+        "source": {
+          "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
+          "url": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "3A",
+        "direction": "across",
+        "row": 3,
+        "col": 1,
+        "answer": "TIELEMANS",
+        "clue": "Marcus Rashford doubled the lead against Forest after ___ opened the scoring.",
+        "topic": "sports",
+        "source": {
+          "title": "Manchester United off bottom after Tielemans and Rashford floor Nottingham Forest",
+          "url": "https://www.theguardian.com/football/2026/dec/27/manchester-united-nottingham-forest-premier-league-match-report",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "4D",
+        "direction": "down",
+        "row": 3,
+        "col": 7,
+        "answer": "ACTOR",
+        "clue": "James Cameron considered the ___ for the title role in The Terminator.",
+        "topic": "entertainment",
+        "source": {
+          "title": "Lance Henriksen obituary",
+          "url": "https://www.theguardian.com/film/2026/dec/27/lance-henriksen-obituary",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "5D",
+        "direction": "down",
+        "row": 5,
+        "col": 9,
+        "answer": "DEPOT",
+        "clue": "Virgin and Eurostar face sharing a London ___.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Fast track: Eurostar gears up for new future with rival Virgin",
+          "url": "https://www.theguardian.com/business/2026/dec/27/eurostar-virgin-share-london-depot",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "6A",
+        "direction": "across",
+        "row": 6,
+        "col": 6,
+        "answer": "ROLE",
+        "clue": "James Cameron considered the actor for the title ___ in The Terminator.",
+        "topic": "entertainment",
+        "source": {
+          "title": "Lance Henriksen obituary",
+          "url": "https://www.theguardian.com/film/2026/dec/27/lance-henriksen-obituary",
+          "published_date": "2026-12-27"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 9,
+        "col": 1,
+        "answer": "LONDON",
+        "clue": "Virgin and Eurostar face sharing a ___ depot.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Fast track: Eurostar gears up for new future with rival Virgin",
+          "url": "https://www.theguardian.com/business/2026/dec/27/eurostar-virgin-share-london-depot",
+          "published_date": "2026-12-27"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "FUTURE"
+          },
+          {
+            "word": "3A",
+            "guess": "TIELEMANS"
+          },
+          {
+            "word": "2D",
+            "guess": "BOLLYWOOD"
+          },
+          {
+            "word": "2A",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 3
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "FUTURE"
+          },
+          {
+            "word": "2D",
+            "guess": "BOLLYWOOD"
+          },
+          {
+            "word": "4D",
+            "guess": "ACTOR"
+          },
+          {
+            "word": "6A",
+            "guess": "ROLE"
+          },
+          {
+            "word": "2A",
+            "guess": ""
+          },
+          {
+            "word": "3A",
+            "guess": ""
+          },
+          {
+            "word": "5D",
+            "guess": ""
+          },
+          {
+            "word": "7A",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 4
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "FUTURE"
+          },
+          {
+            "word": "2A",
+            "guess": "BOXING"
+          },
+          {
+            "word": "2D",
+            "guess": "BOLLYWOOD"
+          },
+          {
+            "word": "7A",
+            "guess": "LONDON"
+          },
+          {
+            "word": "5D",
+            "guess": "DEPOT"
+          },
+          {
+            "word": "3A",
+            "guess": ""
+          },
+          {
+            "word": "4D",
+            "guess": ""
+          },
+          {
+            "word": "6A",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 5
+      }
+    ]
+  },
+  {
+    "round": 5,
+    "date": "2026-12-28",
+    "scores": {
+      "sports_fan": 4,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 6
+    },
+    "before": {
+      "headline/specialty": 0.957143,
+      "headline/outside": 0.823077,
+      "detail/specialty": 0.972727,
+      "detail/outside": 0.035897
+    },
+    "observed_success_failure": {
+      "headline/specialty": [
+        4,
+        0
+      ],
+      "headline/outside": [
+        6,
+        2
+      ],
+      "detail/specialty": [
+        4,
+        0
+      ],
+      "detail/outside": [
+        0,
+        7
+      ]
+    },
+    "after": {
+      "headline/specialty": 0.966667,
+      "headline/outside": 0.805882,
+      "detail/specialty": 0.976923,
+      "detail/outside": 0.030435
+    },
+    "headline_entries": 4,
+    "words": [
+      {
+        "id": "1D",
+        "direction": "down",
+        "row": 1,
+        "col": 2,
+        "answer": "EXODUS",
+        "clue": "London has had biggest ___ of residents among global capitals, says OECD",
+        "topic": "current_affairs",
+        "source": {
+          "title": "London has had biggest exodus of residents among global capitals, says OECD",
+          "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+          "published_date": "2026-12-28"
+        }
+      },
+      {
+        "id": "2D",
+        "direction": "down",
+        "row": 1,
+        "col": 6,
+        "answer": "WITCH",
+        "clue": "The young ___ starts a delivery business after helping Osono at a bakery.",
+        "topic": "entertainment",
+        "source": {
+          "title": "‘Whenever I feel like I’ve lost my direction’: why Kiki’s Delivery Service is my feelgood movie",
+          "url": "https://www.theguardian.com/film/2026/dec/28/kikis-delivery-service-hayao-miyazaki-feelgood-movie",
+          "published_date": "2026-12-28"
+        }
+      },
+      {
+        "id": "3D",
+        "direction": "down",
+        "row": 2,
+        "col": 4,
+        "answer": "BEER",
+        "clue": "Draught plan: why Scotland’s ‘guest ___’ rule could export cheer to pubs in England and Wales",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Draught plan: why Scotland’s ‘guest beer’ rule could export cheer to pubs in England and Wales",
+          "url": "https://www.theguardian.com/business/2026/dec/28/scotland-guest-beer-pub-rule-small-brewers",
+          "published_date": "2026-12-28"
+        }
+      },
+      {
+        "id": "4A",
+        "direction": "across",
+        "row": 3,
+        "col": 1,
+        "answer": "DOMESTIC",
+        "clue": "The airline seeks a place in Australia’s ___ aviation market.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "VietJet puts Qantas and Virgin on notice as it seeks to ‘shake up’ domestic flights in Australia",
+          "url": "https://www.theguardian.com/business/2026/dec/28/vietjet-australia-qantas-virgin-on-notice-domestic-flights",
+          "published_date": "2026-12-28"
+        }
+      },
+      {
+        "id": "5A",
+        "direction": "across",
+        "row": 5,
+        "col": 6,
+        "answer": "HALF",
+        "clue": "Housing costs in the capital exceed the metropolitan average by over ___.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "London has had biggest exodus of residents among global capitals, says OECD",
+          "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+          "published_date": "2026-12-28"
+        }
+      },
+      {
+        "id": "6D",
+        "direction": "down",
+        "row": 5,
+        "col": 8,
+        "answer": "LEEDS",
+        "clue": "The former Valencia coach has also worked at ___ and Huddersfield.",
+        "topic": "sports",
+        "source": {
+          "title": "Ipswich in advanced talks with Carlos Corberán over becoming head coach",
+          "url": "https://www.theguardian.com/football/2026/dec/28/ipswich-carlos-corberan-advanced-talks-head-coach",
+          "published_date": "2026-12-28"
+        }
+      },
+      {
+        "id": "7A",
+        "direction": "across",
+        "row": 7,
+        "col": 6,
+        "answer": "TIED",
+        "clue": "Small brewers could gain access to ___ pubs.",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Draught plan: why Scotland’s ‘guest beer’ rule could export cheer to pubs in England and Wales",
+          "url": "https://www.theguardian.com/business/2026/dec/28/scotland-guest-beer-pub-rule-small-brewers",
+          "published_date": "2026-12-28"
+        }
+      },
+      {
+        "id": "8A",
+        "direction": "across",
+        "row": 9,
+        "col": 5,
+        "answer": "GUEST",
+        "clue": "Draught plan: why Scotland’s ‘___ beer’ rule could export cheer to pubs in England and Wales",
+        "topic": "current_affairs",
+        "source": {
+          "title": "Draught plan: why Scotland’s ‘guest beer’ rule could export cheer to pubs in England and Wales",
+          "url": "https://www.theguardian.com/business/2026/dec/28/scotland-guest-beer-pub-rule-small-brewers",
+          "published_date": "2026-12-28"
+        }
+      }
+    ],
+    "plays": [
+      {
+        "persona": "sports_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "EXODUS"
+          },
+          {
+            "word": "3D",
+            "guess": "BEER"
+          },
+          {
+            "word": "6D",
+            "guess": "LEEDS"
+          },
+          {
+            "word": "8A",
+            "guess": "GUEST"
+          },
+          {
+            "word": "7A",
+            "guess": "BEER"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "4A",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 4
+      },
+      {
+        "persona": "entertainment_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "EXODUS"
+          },
+          {
+            "word": "2D",
+            "guess": "WITCH"
+          },
+          {
+            "word": "3D",
+            "guess": "BEER"
+          },
+          {
+            "word": "8A",
+            "guess": "GUEST"
+          },
+          {
+            "word": "7A",
+            "guess": "PLAN"
+          },
+          {
+            "word": "4A",
+            "guess": ""
+          },
+          {
+            "word": "5A",
+            "guess": ""
+          },
+          {
+            "word": "6D",
+            "guess": ""
+          }
+        ],
+        "gave_up": true,
+        "words_solved": 4
+      },
+      {
+        "persona": "current_affairs_fan",
+        "attempts": [
+          {
+            "word": "1D",
+            "guess": "EXODUS"
+          },
+          {
+            "word": "4A",
+            "guess": "DOMESTIC"
+          },
+          {
+            "word": "3D",
+            "guess": "BEER"
+          },
+          {
+            "word": "7A",
+            "guess": "TIED"
+          },
+          {
+            "word": "8A",
+            "guess": "GUEST"
+          },
+          {
+            "word": "5A",
+            "guess": "HALF"
+          },
+          {
+            "word": "2D",
+            "guess": ""
+          },
+          {
+            "word": "6D",
+            "guess": ""
+          }
+        ],
+        "gave_up": false,
+        "words_solved": 6
+      }
+    ]
+  }
+]

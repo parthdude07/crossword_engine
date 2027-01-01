@@ -13,3 +13,6 @@
 !outputs/improvement_log.json
 !outputs/evaluation.json
 !outputs/report.md
+!upload_news.py
+!news_text.py
+!llm_creator.py

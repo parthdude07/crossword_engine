@@ -48,7 +48,7 @@ Pass `--news-dir PATH` to read eight UTF-8 files named `YYYY-MM-DD.json`, one pe
 }]
 ```
 
-Supply enough candidate nouns per day for eight interlocking words. The fixture includes 16 per day. Topics are sports, entertainment, current_affairs, and other. Candidate annotations belong to the news adapter and are used only by the creator. Its extractor checks actual text occurrences and builds sentence-completion clues from them. Replace fixture editions with verified dated articles for a real-news submission. The earliest five files are training editions. The latest three are held out, including the day before submission.
+Supply enough candidate nouns per day for eight interlocking words. The fixture includes 16 per day. Topics are sports, entertainment, current_affairs, and other. Candidate annotations are optional. When absent, the creator ranks words from the headline and body. The extractor checks actual text occurrences and builds sentence-completion clues from them. Replace fixture editions with verified dated articles for a real-news submission. The earliest five files are training editions. The latest three are held out, including the day before submission.
 
 ## Browser desk
 
@@ -58,3 +58,43 @@ To run locally, use `python3 serve.py` from this directory. The desk reads the c
 **Watch agents** replays the recorded attempts for one persona at a time, with pause, step and playback speed. **Play yourself** starts a separate game. Choose a numbered cell or clue, type the entry, and check it. Correct entries fill their crossings. Click a crossing again to switch entries. Human progress is kept for each edition until the page reloads. **Learning log** shows five training updates, the held-out baseline comparison and downloadable assignment artifacts. Those JSON downloads include the answer keys.
 
 The Compose web service binds to localhost by default. For a hosted demo, route traffic through your hosting platform to the container on port 8080. The image includes the sample run and can also read a mounted output directory. The generator and browser use separate entry points.
+
+**Upload news** accepts pasted English text or a UTF-8 .txt file. Set the publication date, put each headline on its own first line, and separate stories with a line of three dashes. A single paragraph also works if its first sentence can serve as a headline. The adapter extracts candidate words from the text and detects topics with keywords, or you can choose one topic for the whole upload. The trained creator generates one practice edition and runs all three fixed personas. Its source references are local placeholders. Uploaded editions appear in the current tab and use a bounded in-memory server cache (latest 64). Reloading the tab clears its edition list. Server restart clears uploaded puzzles.
+
+
+## Reproduce the dated news run
+
+```sh
+python3 main.py --submission-date 2027-01-01 --news-dir news --output submission
+python3 check_puzzle.py submission/final-*.json
+```
+
+The December 23 practice edition lives in `news/practice/`. The eight subsequent editions use Guardian headlines and short, original article summaries with source metadata. The evaluation reads the final three dates only after the five training updates. The results and one-page report are in `submission/`.
+
+For your own run, `--news-dir` also accepts files named `YYYY-MM-DD.txt` using the same headline, article text, and `---` separator as the browser upload. Date comes from the filename. Plain text needs no annotations or URLs and uses placeholder source references. If both formats exist for a day, the JSON file takes precedence.
+
+## LLM-assisted creator
+
+The optional local Ollama creator reads each article independently and proposes answers and clues, requesting more per article for smaller editions. For paraphrases, it can rebuild the clue by masking the model’s chosen answer in its source sentence. Each candidate records its origin in `candidate_evidence.json`. Python accepts a clue only if filling its single blank with its answer reconstructs a contiguous passage in the source (case-insensitive). It derives headline visibility from the article and keeps evidence for inspection. The player stays fixed. The structural search and five gameplay updates run as in offline mode.
+
+With Ollama running and `qwen2.5:3b` installed:
+
+```sh
+python3 main.py --llm-model qwen2.5:3b --news-dir news --submission-date 2027-01-01 --output llm_submission
+python3 check_puzzle.py llm_submission/final-*.json
+python3 serve.py --llm-model qwen2.5:3b --output llm_submission --port 8081
+```
+
+The last command serves the LLM run and uses the model for news uploads. The batch cache keys responses by the model tag, prompt, generation settings, headline and body. Retain the cache to replay an exact experiment. Web uploads use memory only. The default Ollama address is localhost:11434. Set `CROSSWORD_OLLAMA_URL` for a different trusted instance. A missing model or unavailable service reports an error. Offline runs use the original CLI command.
+
+For Linux Docker with Ollama bound to host loopback:
+
+```sh
+docker build -t crossword_engine .
+mkdir -p llm_submission .llm-cache
+docker run --rm --network host --user "$(id -u):$(id -g)" -v "$PWD/news:/app/news:ro" -v "$PWD/llm_submission:/app/result" -v "$PWD/.llm-cache:/app/.llm-cache" crossword_engine --llm-model qwen2.5:3b --news-dir news --submission-date 2027-01-01 --output result
+```
+
+After generating `llm_submission/`, run `docker compose --profile llm up --build -d web-llm` on Linux to serve the run and LLM uploads at <http://localhost:8081>.
+
+The three final dates are held out from policy training. The initial and trained policies choose from the same generated candidates and the same seeded legal layouts. This comparison isolates the effect of gameplay updates. The dates previously appeared in offline development, and the supplied article bodies are summaries. Performance on new dates and human solvers needs separate evaluation.

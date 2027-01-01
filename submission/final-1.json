@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-29",
+  "grid": [
+    "#LICENCE#",
+    "##N######",
+    "##T######",
+    "SPEND####",
+    "O#N######",
+    "U#D##K##B",
+    "G#ENDED#R",
+    "H#D##E##O",
+    "T###SPANS"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "LICENCE",
+      "clue": "Elsinore’s invented reconciliation between Ian Charleson and Derek Jarman is an abuse of artistic ___",
+      "topic": "entertainment",
+      "source": {
+        "title": "Elsinore’s invented reconciliation between Ian Charleson and Derek Jarman is an abuse of artistic licence",
+        "url": "https://www.theguardian.com/film/2026/dec/29/elsinore-biopics-derek-jarman-hiv",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "INTENDED",
+      "clue": "The spending is ___ to balance supply and demand on the electricity network.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Great Britain’s grid operator to spend almost £5bn to keep lights on in 2026",
+        "url": "https://www.theguardian.com/business/2026/dec/29/great-britain-energy-operator-neso-spend-5bn-rebalance-grid",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "SPEND",
+      "clue": "Great Britain’s grid operator to ___ almost £5bn to keep lights on in 2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Great Britain’s grid operator to spend almost £5bn to keep lights on in 2026",
+        "url": "https://www.theguardian.com/business/2026/dec/29/great-britain-energy-operator-neso-spend-5bn-rebalance-grid",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "SOUGHT",
+      "clue": "Advisers at Teneo had ___ a buyer.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
+        "url": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 6,
+      "col": 6,
+      "answer": "KEEP",
+      "clue": "Great Britain’s grid operator to spend almost £5bn to ___ lights on in 2026",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Great Britain’s grid operator to spend almost £5bn to keep lights on in 2026",
+        "url": "https://www.theguardian.com/business/2026/dec/29/great-britain-energy-operator-neso-spend-5bn-rebalance-grid",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 6,
+      "col": 9,
+      "answer": "BROS",
+      "clue": "Duelling monsters, tech ___ and gory possessions: 30 films to look forward to in 2027",
+      "topic": "entertainment",
+      "source": {
+        "title": "Duelling monsters, tech bros and gory possessions: 30 films to look forward to in 2027",
+        "url": "https://www.theguardian.com/film/2026/dec/29/30-films-to-look-forward-to-in-2027",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "ENDED",
+      "clue": "Leeds ___ Hull’s unbeaten home run while Burnley won at Turf Moor.",
+      "topic": "sports",
+      "source": {
+        "title": "Tottenham 1-1 Brighton, Hull 0-5 Leeds, Championship and more: clockwatch",
+        "url": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "SPANS",
+      "clue": "The preview ___ monster films and stories of possession.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Duelling monsters, tech bros and gory possessions: 30 films to look forward to in 2027",
+        "url": "https://www.theguardian.com/film/2026/dec/29/30-films-to-look-forward-to-in-2027",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "SPEND"
+        },
+        {
+          "word": "4D",
+          "guess": "KEEP"
+        },
+        {
+          "word": "6A",
+          "guess": "ENDED"
+        },
+        {
+          "word": "5D",
+          "guess": "BROS"
+        },
+        {
+          "word": "1A",
+          "guess": "LICENCE"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "SPEND"
+        },
+        {
+          "word": "4D",
+          "guess": "KEEP"
+        },
+        {
+          "word": "7A",
+          "guess": "SPANS"
+        },
+        {
+          "word": "5D",
+          "guess": "BROS"
+        },
+        {
+          "word": "1A",
+          "guess": "LICENCE"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "INTENDED"
+        },
+        {
+          "word": "3A",
+          "guess": "SPEND"
+        },
+        {
+          "word": "3D",
+          "guess": "SOUGHT"
+        },
+        {
+          "word": "4D",
+          "guess": "KEEP"
+        },
+        {
+          "word": "5D",
+          "guess": "BROS"
+        },
+        {
+          "word": "1A",
+          "guess": "LICENCE"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

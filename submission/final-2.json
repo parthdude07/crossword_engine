@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-30",
+  "grid": [
+    "##SET#C##",
+    "##H###H##",
+    "SHOPPERS#",
+    "U#W#I#I##",
+    "M#E#E#S##",
+    "M#D#S####",
+    "E##F#####",
+    "ROGEN####",
+    "###D#####"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "SET",
+      "clue": "UK cinema is ___ to top £1bn at the box office – but has it really bounced back?",
+      "topic": "entertainment",
+      "source": {
+        "title": "UK cinema is set to top £1bn at the box office – but has it really bounced back?",
+        "url": "https://www.theguardian.com/film/2026/dec/30/uk-cinema-box-office-boom-revenue",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "SHOWED",
+      "clue": "December minutes ___ broad support for raising rates again to curb inflation.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+        "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "CHRIS",
+      "clue": "Ramsey left Oxford and brought coaches Tom Hutton and ___ Gunter to Bristol.",
+      "topic": "sports",
+      "source": {
+        "title": "Aaron Ramsey confirmed as Bristol City head coach with club in relegation fight",
+        "url": "https://www.theguardian.com/football/2026/dec/30/aaron-ramsey-appointed-bristol-city-head-coach-oxford-united",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "SHOPPERS",
+      "clue": "___ bought thirty million mince pies.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Aldi’s takings in run-up to Christmas flatline despite record 65m transactions",
+        "url": "https://www.theguardian.com/business/2026/dec/30/aldi-christmas-earnings-flatline-record-transactions",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "SUMMER",
+      "clue": "Spider-Man helped draw ___ audiences.",
+      "topic": "entertainment",
+      "source": {
+        "title": "UK cinema is set to top £1bn at the box office – but has it really bounced back?",
+        "url": "https://www.theguardian.com/film/2026/dec/30/uk-cinema-box-office-boom-revenue",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "PIES",
+      "clue": "Shoppers bought thirty million mince ___.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Aldi’s takings in run-up to Christmas flatline despite record 65m transactions",
+        "url": "https://www.theguardian.com/business/2026/dec/30/aldi-christmas-earnings-flatline-record-transactions",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 7,
+      "col": 4,
+      "answer": "FED",
+      "clue": "___ officials see further rate hikes amid US inflation concern, minutes show",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+        "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "ROGEN",
+      "clue": "Joyce Carol Oates apologises to Seth ___’s mother after calling actor ‘thoroughly unattractive’",
+      "topic": "entertainment",
+      "source": {
+        "title": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+        "url": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SET"
+        },
+        {
+          "word": "2D",
+          "guess": "CHRIS"
+        },
+        {
+          "word": "6A",
+          "guess": "ROGEN"
+        },
+        {
+          "word": "5D",
+          "guess": "FED"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SET"
+        },
+        {
+          "word": "3D",
+          "guess": "SUMMER"
+        },
+        {
+          "word": "6A",
+          "guess": "ROGEN"
+        },
+        {
+          "word": "5D",
+          "guess": "FED"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "SET"
+        },
+        {
+          "word": "1D",
+          "guess": "SHOWED"
+        },
+        {
+          "word": "6A",
+          "guess": "ROGEN"
+        },
+        {
+          "word": "3A",
+          "guess": "SHOPPERS"
+        },
+        {
+          "word": "4D",
+          "guess": "PIES"
+        },
+        {
+          "word": "5D",
+          "guess": "FED"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

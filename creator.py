@@ -1,17 +1,29 @@
 """Candidate extraction, grounded cloze clues, and adaptive layout selection."""
 import re
 from grid import render
+from news_text import candidates
 from player import LIMIT
 
 
-def pool(articles, day):
+def pool(articles, day, model=None):
     cards = {}
     for article in articles:
         if article["published_date"] != day:
             raise ValueError(f"Mixed publication dates in {day}")
         if article["topic"] not in {"sports","entertainment","current_affairs","other"}:
             raise ValueError(f"Unknown topic in {article}")
-        for word in article["candidates"]:
+        if model:
+            target = max(4, (16 + len(articles) - 1) // len(articles))
+            for word, proposal in model.propose(article, target).items():
+                if word not in cards:
+                    headline = bool(re.search(r"\b"+word+r"\b", article["title"], re.I))
+                    cards[word] = dict(**proposal, headline=headline, topic=article["topic"],
+                                       extracted=True, source={k:article[k] for k in ("title","url","published_date")})
+            continue
+        options = article.get("candidates")
+        if options is None:
+            options = candidates(article["title"])[:7] + candidates(article["body"])[:8]
+        for word in options:
             if not re.fullmatch("[A-Z]{3,9}", word) or word in cards:
                 continue
             pattern = re.compile(r"\b" + word + r"\b", re.I)
@@ -21,11 +33,12 @@ def pool(articles, day):
                 if not pattern.search(sentence):
                     continue
                 clue = pattern.sub("___", sentence)
-                if not headline:
+                if not headline and article.get("candidates") is not None:
                     clue = article["title"] + " — " + clue
                 if clue.count("___") != 1 or word in re.sub("[^A-Z]", "", clue.upper()):
                     continue
                 cards[word] = dict(headline=headline, topic=article["topic"], clue=clue,
+                                   extracted=article.get("candidates") is None,
                                    source={k: article[k] for k in ("title","url","published_date")})
                 break
     return cards
@@ -48,6 +61,11 @@ class Creator:
     def select(self, candidates, cards):
         probabilities = self.estimates()
 
+        # An entry printed verbatim in a different visible clue spoils the puzzle.
+        # Precompute the pairs once per edition for automatically extracted cards.
+        spoiled = {w: set(re.findall(r"\b[A-Z]{3,9}\b", c["clue"].upper())) & cards.keys()
+                   for w,c in cards.items() if c["extracted"]}
+
         def cost(layout):
             penalties = []
             for persona in LIMIT:
@@ -61,7 +79,8 @@ class Creator:
                         dist[j] += mass*p
                 penalties.append(sum(v * max(5-i, i-6, 0)**2 for i,v in enumerate(dist)))
             story_count = len({cards[w]["source"]["url"] for w in layout})
-            return round(sum(penalties) + max(penalties), 9), -story_count
+            leaks = sum(len(spoiled[w].intersection(layout)) for w in layout if w in spoiled)
+            return leaks, round(sum(penalties) + max(penalties), 9), -story_count
 
         grid, words = render(min(candidates, key=cost), cards)
         return grid, words

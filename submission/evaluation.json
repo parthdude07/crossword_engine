@@ -1,0 +1,49 @@
+{
+  "input_mode": "supplied news",
+  "seed": 17,
+  "submission_date": "2027-01-01",
+  "days": [
+    {
+      "date": "2026-12-29",
+      "layouts": 48,
+      "baseline": {
+        "sports_fan": 7,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 7
+      },
+      "trained": {
+        "sports_fan": 5,
+        "entertainment_fan": 5,
+        "current_affairs_fan": 6
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "layouts": 48,
+      "baseline": {
+        "sports_fan": 3,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 3
+      },
+      "trained": {
+        "sports_fan": 4,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 6
+      }
+    },
+    {
+      "date": "2026-12-31",
+      "layouts": 46,
+      "baseline": {
+        "sports_fan": 4,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 6
+      },
+      "trained": {
+        "sports_fan": 4,
+        "entertainment_fan": 4,
+        "current_affairs_fan": 6
+      }
+    }
+  ]
+}

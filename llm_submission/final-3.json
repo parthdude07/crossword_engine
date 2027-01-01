@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-31",
+  "grid": [
+    "K########",
+    "I########",
+    "O#T#H###F",
+    "SERVING#A",
+    "K#U#S###M",
+    "S#METAL#I",
+    "##P#O#E#L",
+    "####READY",
+    "####Y#P##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "KIOSKS",
+      "clue": "BT intends to preserve its remaining ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
+        "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "TRUMP",
+      "clue": "___ signs bill banning Chinese car sales in US until at least 2042",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+        "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "HISTORY",
+      "clue": "Rehearsals for a Revolution review – powerfully personal picture of Iranian ___",
+      "topic": "entertainment",
+      "source": {
+        "title": "Rehearsals for a Revolution review – powerfully personal picture of Iranian history",
+        "url": "https://www.theguardian.com/film/2026/dec/31/rehearsals-for-a-revolution-review-pegah-ahangarani-iran",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "FAMILY",
+      "clue": "Pegah Ahangarani uses her ___’s memories to explore political upheaval.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Rehearsals for a Revolution review – powerfully personal picture of Iranian history",
+        "url": "https://www.theguardian.com/film/2026/dec/31/rehearsals-for-a-revolution-review-pegah-ahangarani-iran",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "SERVING",
+      "clue": "BT intends to preserve its remaining kiosks, including those ___ areas with poor mobile reception.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
+        "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "METAL",
+      "clue": "Letters reveal feud between Stanley Kubrick and Full ___ Jacket writer",
+      "topic": "entertainment",
+      "source": {
+        "title": "Letters reveal feud between Stanley Kubrick and Full Metal Jacket writer",
+        "url": "https://www.theguardian.com/film/2026/dec/31/stanley-kubrick-feud-full-metal-jacket-writer-gustav-hasford-letters",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 6,
+      "col": 7,
+      "answer": "LEAP",
+      "clue": "Crack open a tinnie! Canned cocktail and premixed drink sales ___ 28%",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Crack open a tinnie! Canned cocktail and premixed drink sales leap 28%",
+        "url": "https://www.theguardian.com/business/2026/dec/31/canned-cocktail-tins-premixed-drinks-sales-leap-2026",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "answer": "READY",
+      "clue": "Moth is among the brands benefiting from the shift toward ___-mixed drinks.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Crack open a tinnie! Canned cocktail and premixed drink sales leap 28%",
+        "url": "https://www.theguardian.com/business/2026/dec/31/canned-cocktail-tins-premixed-drinks-sales-leap-2026",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "METAL"
+        },
+        {
+          "word": "2D",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "3D",
+          "guess": "HISTORY"
+        },
+        {
+          "word": "7D",
+          "guess": "LEAP"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "FAMILY"
+        },
+        {
+          "word": "6A",
+          "guess": "METAL"
+        },
+        {
+          "word": "2D",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "3D",
+          "guess": "HISTORY"
+        },
+        {
+          "word": "7D",
+          "guess": "LEAP"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "SERVING"
+        },
+        {
+          "word": "6A",
+          "guess": "METAL"
+        },
+        {
+          "word": "8A",
+          "guess": "READY"
+        },
+        {
+          "word": "3D",
+          "guess": "HISTORY"
+        },
+        {
+          "word": "2D",
+          "guess": "TRUMP"
+        },
+        {
+          "word": "7D",
+          "guess": "LEAP"
+        },
+        {
+          "word": "1D",
+          "guess": "KIOSKS"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

@@ -1,0 +1,1508 @@
+{
+  "2026-12-24": {
+    "CONTRACT": {
+      "clue": "Moyes reaches the end of his ___ this summer.",
+      "evidence": "Moyes reaches the end of his CONTRACT this summer.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "David Moyes grapples with dysfunctional club as dark clouds gather at Everton",
+        "url": "https://www.theguardian.com/football/2026/dec/24/david-moyes-everton-premier-league-the-friedkin-group",
+        "published_date": "2026-12-24"
+      }
+    },
+    "SQUAD": {
+      "clue": "Everton have the league’s smallest ___.",
+      "evidence": "Everton have the league’s smallest SQUAD.",
+      "clue_origin": "model",
+      "source": {
+        "title": "David Moyes grapples with dysfunctional club as dark clouds gather at Everton",
+        "url": "https://www.theguardian.com/football/2026/dec/24/david-moyes-everton-premier-league-the-friedkin-group",
+        "published_date": "2026-12-24"
+      }
+    },
+    "DAVID": {
+      "clue": "___ Moyes grapples with dysfunctional club as dark clouds gather at Everton",
+      "evidence": "DAVID Moyes grapples with dysfunctional club as dark clouds gather at Everton",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "David Moyes grapples with dysfunctional club as dark clouds gather at Everton",
+        "url": "https://www.theguardian.com/football/2026/dec/24/david-moyes-everton-premier-league-the-friedkin-group",
+        "published_date": "2026-12-24"
+      }
+    },
+    "MOYES": {
+      "clue": "David ___ grapples with dysfunctional club as dark clouds gather at Everton",
+      "evidence": "David MOYES grapples with dysfunctional club as dark clouds gather at Everton",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "David Moyes grapples with dysfunctional club as dark clouds gather at Everton",
+        "url": "https://www.theguardian.com/football/2026/dec/24/david-moyes-everton-premier-league-the-friedkin-group",
+        "published_date": "2026-12-24"
+      }
+    },
+    "SCREENS": {
+      "clue": "Shah Rukh Khan mania hits India as ‘king of Bollywood’ returns to ___",
+      "evidence": "Shah Rukh Khan mania hits India as ‘king of Bollywood’ returns to SCREENS",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Shah Rukh Khan mania hits India as ‘king of Bollywood’ returns to screens",
+        "url": "https://www.theguardian.com/film/2026/dec/24/shah-rukh-khan-mania-king-bollywood-movie-india",
+        "published_date": "2026-12-24"
+      }
+    },
+    "EFFIGY": {
+      "clue": "Fans celebrated the actor’s return with dawn screenings and a giant paper ___.",
+      "evidence": "Fans celebrated the actor’s return with dawn screenings and a giant paper EFFIGY.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Shah Rukh Khan mania hits India as ‘king of Bollywood’ returns to screens",
+        "url": "https://www.theguardian.com/film/2026/dec/24/shah-rukh-khan-mania-king-bollywood-movie-india",
+        "published_date": "2026-12-24"
+      }
+    },
+    "BOLLYWOOD": {
+      "clue": "Shah Rukh Khan mania hits India as ‘king of ___’ returns to screens",
+      "evidence": "Shah Rukh Khan mania hits India as ‘king of BOLLYWOOD’ returns to screens",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Shah Rukh Khan mania hits India as ‘king of Bollywood’ returns to screens",
+        "url": "https://www.theguardian.com/film/2026/dec/24/shah-rukh-khan-mania-king-bollywood-movie-india",
+        "published_date": "2026-12-24"
+      }
+    },
+    "DAWN": {
+      "clue": "Fans celebrated the actor’s return with ___ screenings and a giant paper effigy.",
+      "evidence": "Fans celebrated the actor’s return with DAWN screenings and a giant paper effigy.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Shah Rukh Khan mania hits India as ‘king of Bollywood’ returns to screens",
+        "url": "https://www.theguardian.com/film/2026/dec/24/shah-rukh-khan-mania-king-bollywood-movie-india",
+        "published_date": "2026-12-24"
+      }
+    },
+    "FTSE": {
+      "clue": "The ___ closed Christmas Eve at its highest level in a fortnight.",
+      "evidence": "The FTSE closed Christmas Eve at its highest level in a fortnight.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Santa rally lifts Wall Street after London stock market hits two-week closing high",
+        "url": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
+        "published_date": "2026-12-24"
+      }
+    },
+    "CHRISTMAS": {
+      "clue": "The FTSE closed ___ Eve at its highest level in a fortnight.",
+      "evidence": "The FTSE closed CHRISTMAS Eve at its highest level in a fortnight.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Santa rally lifts Wall Street after London stock market hits two-week closing high",
+        "url": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
+        "published_date": "2026-12-24"
+      }
+    },
+    "FORTNIGHT": {
+      "clue": "The FTSE closed Christmas Eve at its highest level in a ___.",
+      "evidence": "The FTSE closed Christmas Eve at its highest level in a FORTNIGHT.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Santa rally lifts Wall Street after London stock market hits two-week closing high",
+        "url": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates",
+        "published_date": "2026-12-24"
+      }
+    },
+    "BLACKBURN": {
+      "clue": "The coach previously managed ___ and Sweden.",
+      "evidence": "The coach previously managed BLACKBURN and Sweden.",
+      "clue_origin": "model",
+      "source": {
+        "title": "Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis",
+        "url": "https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer",
+        "published_date": "2026-12-24"
+      }
+    },
+    "SWEDEN": {
+      "clue": "The coach previously managed Blackburn and ___.",
+      "evidence": "The coach previously managed Blackburn and SWEDEN.",
+      "clue_origin": "model",
+      "source": {
+        "title": "Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis",
+        "url": "https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer",
+        "published_date": "2026-12-24"
+      }
+    },
+    "CANCER": {
+      "clue": "Norwich appoint Tomasson until end of season after Clement’s ___ diagnosis",
+      "evidence": "Norwich appoint Tomasson until end of season after Clement’s CANCER diagnosis",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis",
+        "url": "https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer",
+        "published_date": "2026-12-24"
+      }
+    },
+    "DIAGNOSIS": {
+      "clue": "Norwich appoint Tomasson until end of season after Clement’s cancer ___",
+      "evidence": "Norwich appoint Tomasson until end of season after Clement’s cancer DIAGNOSIS",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis",
+        "url": "https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer",
+        "published_date": "2026-12-24"
+      }
+    },
+    "THOUSAND": {
+      "clue": "The proposed ground would seat ten ___ spectators.",
+      "evidence": "The proposed ground would seat ten THOUSAND spectators.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Brighton plot landmark women’s stadium with hope that ‘others follow suit’",
+        "url": "https://www.theguardian.com/football/2026/dec/24/brighton-womens-stadium-moving-the-goalposts-newsletter",
+        "published_date": "2026-12-24"
+      }
+    },
+    "GROUND": {
+      "clue": "The proposed ___ would seat ten thousand spectators.",
+      "evidence": "The proposed GROUND would seat ten thousand spectators.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Brighton plot landmark women’s stadium with hope that ‘others follow suit’",
+        "url": "https://www.theguardian.com/football/2026/dec/24/brighton-womens-stadium-moving-the-goalposts-newsletter",
+        "published_date": "2026-12-24"
+      }
+    },
+    "SUIT": {
+      "clue": "Brighton plot landmark women’s stadium with hope that ‘others follow ___’",
+      "evidence": "Brighton plot landmark women’s stadium with hope that ‘others follow SUIT’",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Brighton plot landmark women’s stadium with hope that ‘others follow suit’",
+        "url": "https://www.theguardian.com/football/2026/dec/24/brighton-womens-stadium-moving-the-goalposts-newsletter",
+        "published_date": "2026-12-24"
+      }
+    },
+    "CORIANDER": {
+      "clue": "Staff described unexpected shipments of broccoli and ___ paste.",
+      "evidence": "Staff described unexpected shipments of broccoli and CORIANDER paste.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "‘Sixty litres of custard’: Woolworths’ ‘weird’ Christmas Eve bargains after weeks of cyber-attack drama",
+        "url": "https://www.theguardian.com/business/2026/dec/24/sixty-litres-of-custard-woolworths-weird-christmas-eve-bargains-after-weeks-of-cyber-attack-drama",
+        "published_date": "2026-12-24"
+      }
+    },
+    "BROCCOLI": {
+      "clue": "Staff described unexpected shipments of ___ and coriander paste.",
+      "evidence": "Staff described unexpected shipments of BROCCOLI and coriander paste.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "‘Sixty litres of custard’: Woolworths’ ‘weird’ Christmas Eve bargains after weeks of cyber-attack drama",
+        "url": "https://www.theguardian.com/business/2026/dec/24/sixty-litres-of-custard-woolworths-weird-christmas-eve-bargains-after-weeks-of-cyber-attack-drama",
+        "published_date": "2026-12-24"
+      }
+    },
+    "CYBER": {
+      "clue": "‘Sixty litres of custard’: Woolworths’ ‘weird’ Christmas Eve bargains after weeks of ___-attack drama",
+      "evidence": "‘Sixty litres of custard’: Woolworths’ ‘weird’ Christmas Eve bargains after weeks of CYBER-attack drama",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "‘Sixty litres of custard’: Woolworths’ ‘weird’ Christmas Eve bargains after weeks of cyber-attack drama",
+        "url": "https://www.theguardian.com/business/2026/dec/24/sixty-litres-of-custard-woolworths-weird-christmas-eve-bargains-after-weeks-of-cyber-attack-drama",
+        "published_date": "2026-12-24"
+      }
+    },
+    "DRAMA": {
+      "clue": "‘Sixty litres of custard’: Woolworths’ ‘weird’ Christmas Eve bargains after weeks of cyber-attack ___",
+      "evidence": "‘Sixty litres of custard’: Woolworths’ ‘weird’ Christmas Eve bargains after weeks of cyber-attack DRAMA",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "‘Sixty litres of custard’: Woolworths’ ‘weird’ Christmas Eve bargains after weeks of cyber-attack drama",
+        "url": "https://www.theguardian.com/business/2026/dec/24/sixty-litres-of-custard-woolworths-weird-christmas-eve-bargains-after-weeks-of-cyber-attack-drama",
+        "published_date": "2026-12-24"
+      }
+    }
+  },
+  "2026-12-25": {
+    "SPURS": {
+      "clue": "The ___ manager wants transfer funds after a summer of squad rebuilding.",
+      "evidence": "The SPURS manager wants transfer funds after a summer of squad rebuilding.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "De Zerbi says Tottenham must spend in January to keep up with competition",
+        "url": "https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition",
+        "published_date": "2026-12-25"
+      }
+    },
+    "TENTH": {
+      "clue": "The chart result coincides with the ___ anniversary of George Michael’s death.",
+      "evidence": "The chart result coincides with the TENTH anniversary of George Michael’s death.",
+      "clue_origin": "model",
+      "source": {
+        "title": "Wham!’s Last Christmas becomes UK Christmas No 1 for third time",
+        "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
+        "published_date": "2026-12-25"
+      }
+    },
+    "DEATH": {
+      "clue": "The chart result coincides with the tenth anniversary of George Michael’s ___.",
+      "evidence": "The chart result coincides with the tenth anniversary of George Michael’s DEATH.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Wham!’s Last Christmas becomes UK Christmas No 1 for third time",
+        "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
+        "published_date": "2026-12-25"
+      }
+    },
+    "COINCIDES": {
+      "clue": "The chart result ___ with the tenth anniversary of George Michael’s death.",
+      "evidence": "The chart result COINCIDES with the tenth anniversary of George Michael’s death.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Wham!’s Last Christmas becomes UK Christmas No 1 for third time",
+        "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
+        "published_date": "2026-12-25"
+      }
+    },
+    "THIRD": {
+      "clue": "Wham!’s Last Christmas becomes UK Christmas No 1 for ___ time",
+      "evidence": "Wham!’s Last Christmas becomes UK Christmas No 1 for THIRD time",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Wham!’s Last Christmas becomes UK Christmas No 1 for third time",
+        "url": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
+        "published_date": "2026-12-25"
+      }
+    },
+    "INFLATION": {
+      "clue": "Asking prices fell sharply in Westminster as ___ weighed on sales.",
+      "evidence": "Asking prices fell sharply in Westminster as INFLATION weighed on sales.",
+      "clue_origin": "model",
+      "source": {
+        "title": "Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027",
+        "url": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
+        "published_date": "2026-12-25"
+      }
+    },
+    "WEIGHED": {
+      "clue": "Asking prices fell sharply in Westminster as inflation ___ on sales.",
+      "evidence": "Asking prices fell sharply in Westminster as inflation WEIGHED on sales.",
+      "clue_origin": "model",
+      "source": {
+        "title": "Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027",
+        "url": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
+        "published_date": "2026-12-25"
+      }
+    },
+    "RIGHT": {
+      "clue": "The Hungary captain played at ___-back against Spurs.",
+      "evidence": "The Hungary captain played at RIGHT-back against Spurs.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "‘No doubt’: Iraola insists Szoboszlai still has a place in Liverpool’s midfield",
+        "url": "https://www.theguardian.com/football/2026/dec/25/dominik-szoboszlai-liverpool-andoni-iraola-position-tactics-midfield",
+        "published_date": "2026-12-25"
+      }
+    },
+    "CAPTAIN": {
+      "clue": "The Hungary ___ played at right-back against Spurs.",
+      "evidence": "The Hungary CAPTAIN played at right-back against Spurs.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "‘No doubt’: Iraola insists Szoboszlai still has a place in Liverpool’s midfield",
+        "url": "https://www.theguardian.com/football/2026/dec/25/dominik-szoboszlai-liverpool-andoni-iraola-position-tactics-midfield",
+        "published_date": "2026-12-25"
+      }
+    },
+    "REFEREE": {
+      "clue": "The Charlton keeper remained on the pitch after the ___ abandoned the match.",
+      "evidence": "The Charlton keeper remained on the pitch after the REFEREE abandoned the match.",
+      "clue_origin": "model",
+      "source": {
+        "title": "How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge",
+        "url": "https://www.theguardian.com/football/2026/dec/25/sam-bartram-christmas-day-football-fog-charlton-chelsea",
+        "published_date": "2026-12-25"
+      }
+    },
+    "ABANDONED": {
+      "clue": "The Charlton keeper remained on the pitch after the referee ___ the match.",
+      "evidence": "The Charlton keeper remained on the pitch after the referee ABANDONED the match.",
+      "clue_origin": "model",
+      "source": {
+        "title": "How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge",
+        "url": "https://www.theguardian.com/football/2026/dec/25/sam-bartram-christmas-day-football-fog-charlton-chelsea",
+        "published_date": "2026-12-25"
+      }
+    },
+    "MATCH": {
+      "clue": "The Charlton keeper remained on the pitch after the referee abandoned the ___.",
+      "evidence": "The Charlton keeper remained on the pitch after the referee abandoned the MATCH.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge",
+        "url": "https://www.theguardian.com/football/2026/dec/25/sam-bartram-christmas-day-football-fog-charlton-chelsea",
+        "published_date": "2026-12-25"
+      }
+    },
+    "CHRISTMAS": {
+      "clue": "How Sam Bartram was lost in the ___ Day fog at Stamford Bridge",
+      "evidence": "How Sam Bartram was lost in the CHRISTMAS Day fog at Stamford Bridge",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge",
+        "url": "https://www.theguardian.com/football/2026/dec/25/sam-bartram-christmas-day-football-fog-charlton-chelsea",
+        "published_date": "2026-12-25"
+      }
+    },
+    "OWNER": {
+      "clue": "Lausanne share an ___ with Manchester United.",
+      "evidence": "Lausanne share an OWNER with Manchester United.",
+      "clue_origin": "model",
+      "source": {
+        "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
+        "url": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
+        "published_date": "2026-12-25"
+      }
+    },
+    "BOTTOM": {
+      "clue": "United in struggle: how Lausanne, another Ineos club, also sit rock ___",
+      "evidence": "United in struggle: how Lausanne, another Ineos club, also sit rock BOTTOM",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
+        "url": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
+        "published_date": "2026-12-25"
+      }
+    },
+    "LAUSANNE": {
+      "clue": "United in struggle: how ___, another Ineos club, also sit rock bottom",
+      "evidence": "United in struggle: how LAUSANNE, another Ineos club, also sit rock bottom",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
+        "url": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
+        "published_date": "2026-12-25"
+      }
+    }
+  },
+  "2026-12-26": {
+    "HEADER": {
+      "clue": "John Egan cancelled out a ___ from Alexis Mac Allister.",
+      "evidence": "John Egan cancelled out a HEADER from Alexis Mac Allister.",
+      "clue_origin": "model",
+      "source": {
+        "title": "Hull City 1-1 Liverpool: Premier League",
+        "url": "https://www.theguardian.com/football/live/2026/dec/26/hull-city-v-liverpool-premier-league-live",
+        "published_date": "2026-12-26"
+      }
+    },
+    "EGAN": {
+      "clue": "John ___ cancelled out a header from Alexis Mac Allister.",
+      "evidence": "John EGAN cancelled out a header from Alexis Mac Allister.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Hull City 1-1 Liverpool: Premier League",
+        "url": "https://www.theguardian.com/football/live/2026/dec/26/hull-city-v-liverpool-premier-league-live",
+        "published_date": "2026-12-26"
+      }
+    },
+    "MAC": {
+      "clue": "John Egan cancelled out a header from Alexis ___ Allister.",
+      "evidence": "John Egan cancelled out a header from Alexis MAC Allister.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Hull City 1-1 Liverpool: Premier League",
+        "url": "https://www.theguardian.com/football/live/2026/dec/26/hull-city-v-liverpool-premier-league-live",
+        "published_date": "2026-12-26"
+      }
+    },
+    "ALLISTER": {
+      "clue": "John Egan cancelled out a header from Alexis Mac ___.",
+      "evidence": "John Egan cancelled out a header from Alexis Mac ALLISTER.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Hull City 1-1 Liverpool: Premier League",
+        "url": "https://www.theguardian.com/football/live/2026/dec/26/hull-city-v-liverpool-premier-league-live",
+        "published_date": "2026-12-26"
+      }
+    },
+    "ABRAMS": {
+      "clue": "The holiday selection includes Resident Evil, with Austin ___ playing a medical courier.",
+      "evidence": "The holiday selection includes Resident Evil, with Austin ABRAMS playing a medical courier.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "The ultimate slobbing-out guide: 40 old and new films and TV shows to binge on",
+        "url": "https://www.theguardian.com/film/2026/dec/26/films-tv-for-christmas-holiday-best-2026-family-favourites-classics",
+        "published_date": "2026-12-26"
+      }
+    },
+    "RESIDENT": {
+      "clue": "The holiday selection includes ___ Evil, with Austin Abrams playing a medical courier.",
+      "evidence": "The holiday selection includes RESIDENT Evil, with Austin Abrams playing a medical courier.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "The ultimate slobbing-out guide: 40 old and new films and TV shows to binge on",
+        "url": "https://www.theguardian.com/film/2026/dec/26/films-tv-for-christmas-holiday-best-2026-family-favourites-classics",
+        "published_date": "2026-12-26"
+      }
+    },
+    "EVIL": {
+      "clue": "The holiday selection includes Resident ___, with Austin Abrams playing a medical courier.",
+      "evidence": "The holiday selection includes Resident EVIL, with Austin Abrams playing a medical courier.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "The ultimate slobbing-out guide: 40 old and new films and TV shows to binge on",
+        "url": "https://www.theguardian.com/film/2026/dec/26/films-tv-for-christmas-holiday-best-2026-family-favourites-classics",
+        "published_date": "2026-12-26"
+      }
+    },
+    "COURIER": {
+      "clue": "The holiday selection includes Resident Evil, with Austin Abrams playing a medical ___.",
+      "evidence": "The holiday selection includes Resident Evil, with Austin Abrams playing a medical COURIER.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "The ultimate slobbing-out guide: 40 old and new films and TV shows to binge on",
+        "url": "https://www.theguardian.com/film/2026/dec/26/films-tv-for-christmas-holiday-best-2026-family-favourites-classics",
+        "published_date": "2026-12-26"
+      }
+    },
+    "CENTURY": {
+      "clue": "Closing the Cologne plant will end a ___ of German car production by Ford.",
+      "evidence": "Closing the Cologne plant will end a CENTURY of German car production by Ford.",
+      "clue_origin": "model",
+      "source": {
+        "title": "‘Into the unknown’: Cologne closure to end 100 years of Ford making cars in Germany",
+        "url": "https://www.theguardian.com/business/2026/dec/26/factory-closure-ford-cologne-niehl-germany",
+        "published_date": "2026-12-26"
+      }
+    },
+    "PLANT": {
+      "clue": "Closing the Cologne ___ will end a century of German car production by Ford.",
+      "evidence": "Closing the Cologne PLANT will end a century of German car production by Ford.",
+      "clue_origin": "model",
+      "source": {
+        "title": "‘Into the unknown’: Cologne closure to end 100 years of Ford making cars in Germany",
+        "url": "https://www.theguardian.com/business/2026/dec/26/factory-closure-ford-cologne-niehl-germany",
+        "published_date": "2026-12-26"
+      }
+    },
+    "GERMAN": {
+      "clue": "Closing the Cologne plant will end a century of ___ car production by Ford.",
+      "evidence": "Closing the Cologne plant will end a century of GERMAN car production by Ford.",
+      "clue_origin": "model",
+      "source": {
+        "title": "‘Into the unknown’: Cologne closure to end 100 years of Ford making cars in Germany",
+        "url": "https://www.theguardian.com/business/2026/dec/26/factory-closure-ford-cologne-niehl-germany",
+        "published_date": "2026-12-26"
+      }
+    },
+    "SLIP": {
+      "clue": "A Rangers win followed a ___ by Celtic.",
+      "evidence": "A Rangers win followed a SLIP by Celtic.",
+      "clue_origin": "model",
+      "source": {
+        "title": "Scottish roundup: Altena free-kick takes Edinburgh derby spoils as Hearts beat Hibs",
+        "url": "https://www.theguardian.com/football/2026/dec/26/scottish-roundup-celtic-motherwell-rangers-aberdeen",
+        "published_date": "2026-12-26"
+      }
+    },
+    "DERBY": {
+      "clue": "Scottish roundup: Altena free-kick takes Edinburgh ___ spoils as Hearts beat Hibs",
+      "evidence": "Scottish roundup: Altena free-kick takes Edinburgh DERBY spoils as Hearts beat Hibs",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Scottish roundup: Altena free-kick takes Edinburgh derby spoils as Hearts beat Hibs",
+        "url": "https://www.theguardian.com/football/2026/dec/26/scottish-roundup-celtic-motherwell-rangers-aberdeen",
+        "published_date": "2026-12-26"
+      }
+    },
+    "HIBS": {
+      "clue": "Scottish roundup: Altena free-kick takes Edinburgh derby spoils as Hearts beat ___",
+      "evidence": "Scottish roundup: Altena free-kick takes Edinburgh derby spoils as Hearts beat HIBS",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Scottish roundup: Altena free-kick takes Edinburgh derby spoils as Hearts beat Hibs",
+        "url": "https://www.theguardian.com/football/2026/dec/26/scottish-roundup-celtic-motherwell-rangers-aberdeen",
+        "published_date": "2026-12-26"
+      }
+    },
+    "HEARTS": {
+      "clue": "Scottish roundup: Altena free-kick takes Edinburgh derby spoils as ___ beat Hibs",
+      "evidence": "Scottish roundup: Altena free-kick takes Edinburgh derby spoils as HEARTS beat Hibs",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Scottish roundup: Altena free-kick takes Edinburgh derby spoils as Hearts beat Hibs",
+        "url": "https://www.theguardian.com/football/2026/dec/26/scottish-roundup-celtic-motherwell-rangers-aberdeen",
+        "published_date": "2026-12-26"
+      }
+    },
+    "DRAW": {
+      "clue": "Aluko praised the effort his players put into the ___.",
+      "evidence": "Aluko praised the effort his players put into the DRAW.",
+      "clue_origin": "model",
+      "source": {
+        "title": "Aluko proud of ‘fantastic’ players after managerless Ipswich hold Brentford",
+        "url": "https://www.theguardian.com/football/2026/dec/26/ipswich-brentford-premier-league-match-report",
+        "published_date": "2026-12-26"
+      }
+    },
+    "BRINE": {
+      "clue": "Pass the ___! Pickle juice drinks prove popular this Christmas",
+      "evidence": "Pass the BRINE! Pickle juice drinks prove popular this Christmas",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Pass the brine! Pickle juice drinks prove popular this Christmas",
+        "url": "https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas",
+        "published_date": "2026-12-26"
+      }
+    },
+    "SOFT": {
+      "clue": "The savoury drinks offer an alternative to sweet ___ drinks.",
+      "evidence": "The savoury drinks offer an alternative to sweet SOFT drinks.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Pass the brine! Pickle juice drinks prove popular this Christmas",
+        "url": "https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas",
+        "published_date": "2026-12-26"
+      }
+    },
+    "DRINKS": {
+      "clue": "Pass the brine! Pickle juice ___ prove popular this Christmas",
+      "evidence": "Pass the brine! Pickle juice DRINKS prove popular this Christmas",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Pass the brine! Pickle juice drinks prove popular this Christmas",
+        "url": "https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas",
+        "published_date": "2026-12-26"
+      }
+    },
+    "SWEET": {
+      "clue": "The savoury drinks offer an alternative to ___ soft drinks.",
+      "evidence": "The savoury drinks offer an alternative to SWEET soft drinks.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Pass the brine! Pickle juice drinks prove popular this Christmas",
+        "url": "https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas",
+        "published_date": "2026-12-26"
+      }
+    }
+  },
+  "2026-12-27": {
+    "TIELEMANS": {
+      "clue": "Marcus Rashford doubled the lead against Forest after ___ opened the scoring.",
+      "evidence": "Marcus Rashford doubled the lead against Forest after TIELEMANS opened the scoring.",
+      "clue_origin": "model",
+      "source": {
+        "title": "Manchester United off bottom after Tielemans and Rashford floor Nottingham Forest",
+        "url": "https://www.theguardian.com/football/2026/dec/27/manchester-united-nottingham-forest-premier-league-match-report",
+        "published_date": "2026-12-27"
+      }
+    },
+    "RASHFORD": {
+      "clue": "Marcus ___ doubled the lead against Forest after Tielemans opened the scoring.",
+      "evidence": "Marcus RASHFORD doubled the lead against Forest after Tielemans opened the scoring.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Manchester United off bottom after Tielemans and Rashford floor Nottingham Forest",
+        "url": "https://www.theguardian.com/football/2026/dec/27/manchester-united-nottingham-forest-premier-league-match-report",
+        "published_date": "2026-12-27"
+      }
+    },
+    "FOREST": {
+      "clue": "Marcus Rashford doubled the lead against ___ after Tielemans opened the scoring.",
+      "evidence": "Marcus Rashford doubled the lead against FOREST after Tielemans opened the scoring.",
+      "clue_origin": "model",
+      "source": {
+        "title": "Manchester United off bottom after Tielemans and Rashford floor Nottingham Forest",
+        "url": "https://www.theguardian.com/football/2026/dec/27/manchester-united-nottingham-forest-premier-league-match-report",
+        "published_date": "2026-12-27"
+      }
+    },
+    "DURGA": {
+      "clue": "Director Siddharth Anand removed a fight featuring women dressed as ___.",
+      "evidence": "Director Siddharth Anand removed a fight featuring women dressed as DURGA.",
+      "clue_origin": "model",
+      "source": {
+        "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
+        "url": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
+        "published_date": "2026-12-27"
+      }
+    },
+    "PROTESTS": {
+      "clue": "Scene cut from Bollywood blockbuster after ___ from Hindu nationalists",
+      "evidence": "Scene cut from Bollywood blockbuster after PROTESTS from Hindu nationalists",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
+        "url": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
+        "published_date": "2026-12-27"
+      }
+    },
+    "BOLLYWOOD": {
+      "clue": "Scene cut from ___ blockbuster after protests from Hindu nationalists",
+      "evidence": "Scene cut from BOLLYWOOD blockbuster after protests from Hindu nationalists",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
+        "url": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
+        "published_date": "2026-12-27"
+      }
+    },
+    "FIGHT": {
+      "clue": "Director Siddharth Anand removed a ___ featuring women dressed as Durga.",
+      "evidence": "Director Siddharth Anand removed a FIGHT featuring women dressed as Durga.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
+        "url": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
+        "published_date": "2026-12-27"
+      }
+    },
+    "TENTH": {
+      "clue": "Almost a ___ fewer people visited shops than on Boxing Day a year earlier.",
+      "evidence": "Almost a TENTH fewer people visited shops than on Boxing Day a year earlier.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Boxing Day shopper numbers down almost 10% in UK compared with 2025",
+        "url": "https://www.theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather",
+        "published_date": "2026-12-27"
+      }
+    },
+    "BOXING": {
+      "clue": "Almost a tenth fewer people visited shops than on ___ Day a year earlier.",
+      "evidence": "Almost a tenth fewer people visited shops than on BOXING Day a year earlier.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Boxing Day shopper numbers down almost 10% in UK compared with 2025",
+        "url": "https://www.theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather",
+        "published_date": "2026-12-27"
+      }
+    },
+    "TITLE": {
+      "clue": "James Cameron considered the actor for the ___ role in The Terminator.",
+      "evidence": "James Cameron considered the actor for the TITLE role in The Terminator.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Lance Henriksen obituary",
+        "url": "https://www.theguardian.com/film/2026/dec/27/lance-henriksen-obituary",
+        "published_date": "2026-12-27"
+      }
+    },
+    "ROLE": {
+      "clue": "James Cameron considered the actor for the title ___ in The Terminator.",
+      "evidence": "James Cameron considered the actor for the title ROLE in The Terminator.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Lance Henriksen obituary",
+        "url": "https://www.theguardian.com/film/2026/dec/27/lance-henriksen-obituary",
+        "published_date": "2026-12-27"
+      }
+    },
+    "ACTOR": {
+      "clue": "James Cameron considered the ___ for the title role in The Terminator.",
+      "evidence": "James Cameron considered the ACTOR for the title role in The Terminator.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Lance Henriksen obituary",
+        "url": "https://www.theguardian.com/film/2026/dec/27/lance-henriksen-obituary",
+        "published_date": "2026-12-27"
+      }
+    },
+    "DEPOT": {
+      "clue": "Virgin and Eurostar face sharing a London ___.",
+      "evidence": "Virgin and Eurostar face sharing a London DEPOT.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Fast track: Eurostar gears up for new future with rival Virgin",
+        "url": "https://www.theguardian.com/business/2026/dec/27/eurostar-virgin-share-london-depot",
+        "published_date": "2026-12-27"
+      }
+    },
+    "FUTURE": {
+      "clue": "Fast track: Eurostar gears up for new ___ with rival Virgin",
+      "evidence": "Fast track: Eurostar gears up for new FUTURE with rival Virgin",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Fast track: Eurostar gears up for new future with rival Virgin",
+        "url": "https://www.theguardian.com/business/2026/dec/27/eurostar-virgin-share-london-depot",
+        "published_date": "2026-12-27"
+      }
+    },
+    "LONDON": {
+      "clue": "Virgin and Eurostar face sharing a ___ depot.",
+      "evidence": "Virgin and Eurostar face sharing a LONDON depot.",
+      "clue_origin": "model",
+      "source": {
+        "title": "Fast track: Eurostar gears up for new future with rival Virgin",
+        "url": "https://www.theguardian.com/business/2026/dec/27/eurostar-virgin-share-london-depot",
+        "published_date": "2026-12-27"
+      }
+    },
+    "SHARING": {
+      "clue": "Virgin and Eurostar face ___ a London depot.",
+      "evidence": "Virgin and Eurostar face SHARING a London depot.",
+      "clue_origin": "model",
+      "source": {
+        "title": "Fast track: Eurostar gears up for new future with rival Virgin",
+        "url": "https://www.theguardian.com/business/2026/dec/27/eurostar-virgin-share-london-depot",
+        "published_date": "2026-12-27"
+      }
+    }
+  },
+  "2026-12-28": {
+    "LEEDS": {
+      "clue": "The former Valencia coach has also worked at ___ and Huddersfield.",
+      "evidence": "The former Valencia coach has also worked at LEEDS and Huddersfield.",
+      "clue_origin": "model",
+      "source": {
+        "title": "Ipswich in advanced talks with Carlos Corberán over becoming head coach",
+        "url": "https://www.theguardian.com/football/2026/dec/28/ipswich-carlos-corberan-advanced-talks-head-coach",
+        "published_date": "2026-12-28"
+      }
+    },
+    "VALENCIA": {
+      "clue": "The former ___ coach has also worked at Leeds and Huddersfield.",
+      "evidence": "The former VALENCIA coach has also worked at Leeds and Huddersfield.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Ipswich in advanced talks with Carlos Corberán over becoming head coach",
+        "url": "https://www.theguardian.com/football/2026/dec/28/ipswich-carlos-corberan-advanced-talks-head-coach",
+        "published_date": "2026-12-28"
+      }
+    },
+    "BAKERY": {
+      "clue": "The young witch starts a delivery business after helping Osono at a ___.",
+      "evidence": "The young witch starts a delivery business after helping Osono at a BAKERY.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "‘Whenever I feel like I’ve lost my direction’: why Kiki’s Delivery Service is my feelgood movie",
+        "url": "https://www.theguardian.com/film/2026/dec/28/kikis-delivery-service-hayao-miyazaki-feelgood-movie",
+        "published_date": "2026-12-28"
+      }
+    },
+    "WITCH": {
+      "clue": "The young ___ starts a delivery business after helping Osono at a bakery.",
+      "evidence": "The young WITCH starts a delivery business after helping Osono at a bakery.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "‘Whenever I feel like I’ve lost my direction’: why Kiki’s Delivery Service is my feelgood movie",
+        "url": "https://www.theguardian.com/film/2026/dec/28/kikis-delivery-service-hayao-miyazaki-feelgood-movie",
+        "published_date": "2026-12-28"
+      }
+    },
+    "OSONO": {
+      "clue": "The young witch starts a delivery business after helping ___ at a bakery.",
+      "evidence": "The young witch starts a delivery business after helping OSONO at a bakery.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "‘Whenever I feel like I’ve lost my direction’: why Kiki’s Delivery Service is my feelgood movie",
+        "url": "https://www.theguardian.com/film/2026/dec/28/kikis-delivery-service-hayao-miyazaki-feelgood-movie",
+        "published_date": "2026-12-28"
+      }
+    },
+    "DELIVERY": {
+      "clue": "The young witch starts a ___ business after helping Osono at a bakery.",
+      "evidence": "The young witch starts a DELIVERY business after helping Osono at a bakery.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "‘Whenever I feel like I’ve lost my direction’: why Kiki’s Delivery Service is my feelgood movie",
+        "url": "https://www.theguardian.com/film/2026/dec/28/kikis-delivery-service-hayao-miyazaki-feelgood-movie",
+        "published_date": "2026-12-28"
+      }
+    },
+    "CAPITAL": {
+      "clue": "Housing costs in the ___ exceed the metropolitan average by over half.",
+      "evidence": "Housing costs in the CAPITAL exceed the metropolitan average by over half.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "London has had biggest exodus of residents among global capitals, says OECD",
+        "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+        "published_date": "2026-12-28"
+      }
+    },
+    "HALF": {
+      "clue": "Housing costs in the capital exceed the metropolitan average by over ___.",
+      "evidence": "Housing costs in the capital exceed the metropolitan average by over HALF.",
+      "clue_origin": "model",
+      "source": {
+        "title": "London has had biggest exodus of residents among global capitals, says OECD",
+        "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+        "published_date": "2026-12-28"
+      }
+    },
+    "EXODUS": {
+      "clue": "London has had biggest ___ of residents among global capitals, says OECD",
+      "evidence": "London has had biggest EXODUS of residents among global capitals, says OECD",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "London has had biggest exodus of residents among global capitals, says OECD",
+        "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+        "published_date": "2026-12-28"
+      }
+    },
+    "TIED": {
+      "clue": "Small brewers could gain access to ___ pubs.",
+      "evidence": "Small brewers could gain access to TIED pubs.",
+      "clue_origin": "model",
+      "source": {
+        "title": "Draught plan: why Scotland’s ‘guest beer’ rule could export cheer to pubs in England and Wales",
+        "url": "https://www.theguardian.com/business/2026/dec/28/scotland-guest-beer-pub-rule-small-brewers",
+        "published_date": "2026-12-28"
+      }
+    },
+    "BEER": {
+      "clue": "Draught plan: why Scotland’s ‘guest ___’ rule could export cheer to pubs in England and Wales",
+      "evidence": "Draught plan: why Scotland’s ‘guest BEER’ rule could export cheer to pubs in England and Wales",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Draught plan: why Scotland’s ‘guest beer’ rule could export cheer to pubs in England and Wales",
+        "url": "https://www.theguardian.com/business/2026/dec/28/scotland-guest-beer-pub-rule-small-brewers",
+        "published_date": "2026-12-28"
+      }
+    },
+    "SCOTLAND": {
+      "clue": "Draught plan: why ___’s ‘guest beer’ rule could export cheer to pubs in England and Wales",
+      "evidence": "Draught plan: why SCOTLAND’s ‘guest beer’ rule could export cheer to pubs in England and Wales",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Draught plan: why Scotland’s ‘guest beer’ rule could export cheer to pubs in England and Wales",
+        "url": "https://www.theguardian.com/business/2026/dec/28/scotland-guest-beer-pub-rule-small-brewers",
+        "published_date": "2026-12-28"
+      }
+    },
+    "GUEST": {
+      "clue": "Draught plan: why Scotland’s ‘___ beer’ rule could export cheer to pubs in England and Wales",
+      "evidence": "Draught plan: why Scotland’s ‘GUEST beer’ rule could export cheer to pubs in England and Wales",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Draught plan: why Scotland’s ‘guest beer’ rule could export cheer to pubs in England and Wales",
+        "url": "https://www.theguardian.com/business/2026/dec/28/scotland-guest-beer-pub-rule-small-brewers",
+        "published_date": "2026-12-28"
+      }
+    },
+    "MARKET": {
+      "clue": "The airline seeks a place in Australia’s domestic aviation ___.",
+      "evidence": "The airline seeks a place in Australia’s domestic aviation MARKET.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "VietJet puts Qantas and Virgin on notice as it seeks to ‘shake up’ domestic flights in Australia",
+        "url": "https://www.theguardian.com/business/2026/dec/28/vietjet-australia-qantas-virgin-on-notice-domestic-flights",
+        "published_date": "2026-12-28"
+      }
+    },
+    "DOMESTIC": {
+      "clue": "The airline seeks a place in Australia’s ___ aviation market.",
+      "evidence": "The airline seeks a place in Australia’s DOMESTIC aviation market.",
+      "clue_origin": "model",
+      "source": {
+        "title": "VietJet puts Qantas and Virgin on notice as it seeks to ‘shake up’ domestic flights in Australia",
+        "url": "https://www.theguardian.com/business/2026/dec/28/vietjet-australia-qantas-virgin-on-notice-domestic-flights",
+        "published_date": "2026-12-28"
+      }
+    }
+  },
+  "2026-12-29": {
+    "COVENTRY": {
+      "clue": "Supporters jeered Fofana at ___ after his remarks about a missed penalty.",
+      "evidence": "Supporters jeered Fofana at COVENTRY after his remarks about a missed penalty.",
+      "clue_origin": "model",
+      "source": {
+        "title": "Wesley Fofana apologises to Chelsea fans after being booed over interview",
+        "url": "https://www.theguardian.com/football/2026/dec/29/wesley-fofana-apologises-to-chelsea-fans-interview",
+        "published_date": "2026-12-29"
+      }
+    },
+    "BOOED": {
+      "clue": "Wesley Fofana apologises to Chelsea fans after being ___ over interview",
+      "evidence": "Wesley Fofana apologises to Chelsea fans after being BOOED over interview",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Wesley Fofana apologises to Chelsea fans after being booed over interview",
+        "url": "https://www.theguardian.com/football/2026/dec/29/wesley-fofana-apologises-to-chelsea-fans-interview",
+        "published_date": "2026-12-29"
+      }
+    },
+    "MISSED": {
+      "clue": "Supporters jeered Fofana at Coventry after his remarks about a ___ penalty.",
+      "evidence": "Supporters jeered Fofana at Coventry after his remarks about a MISSED penalty.",
+      "clue_origin": "model",
+      "source": {
+        "title": "Wesley Fofana apologises to Chelsea fans after being booed over interview",
+        "url": "https://www.theguardian.com/football/2026/dec/29/wesley-fofana-apologises-to-chelsea-fans-interview",
+        "published_date": "2026-12-29"
+      }
+    },
+    "PENALTY": {
+      "clue": "Supporters jeered Fofana at Coventry after his remarks about a missed ___.",
+      "evidence": "Supporters jeered Fofana at Coventry after his remarks about a missed PENALTY.",
+      "clue_origin": "model",
+      "source": {
+        "title": "Wesley Fofana apologises to Chelsea fans after being booed over interview",
+        "url": "https://www.theguardian.com/football/2026/dec/29/wesley-fofana-apologises-to-chelsea-fans-interview",
+        "published_date": "2026-12-29"
+      }
+    },
+    "ARTISTIC": {
+      "clue": "Elsinore’s invented reconciliation between Ian Charleson and Derek Jarman is an abuse of ___ licence",
+      "evidence": "Elsinore’s invented reconciliation between Ian Charleson and Derek Jarman is an abuse of ARTISTIC licence",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Elsinore’s invented reconciliation between Ian Charleson and Derek Jarman is an abuse of artistic licence",
+        "url": "https://www.theguardian.com/film/2026/dec/29/elsinore-biopics-derek-jarman-hiv",
+        "published_date": "2026-12-29"
+      }
+    },
+    "LICENCE": {
+      "clue": "Elsinore’s invented reconciliation between Ian Charleson and Derek Jarman is an abuse of artistic ___",
+      "evidence": "Elsinore’s invented reconciliation between Ian Charleson and Derek Jarman is an abuse of artistic LICENCE",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Elsinore’s invented reconciliation between Ian Charleson and Derek Jarman is an abuse of artistic licence",
+        "url": "https://www.theguardian.com/film/2026/dec/29/elsinore-biopics-derek-jarman-hiv",
+        "published_date": "2026-12-29"
+      }
+    },
+    "CHARLESON": {
+      "clue": "Andrew Scott portrays ___ and David Dawson plays Jarman.",
+      "evidence": "Andrew Scott portrays CHARLESON and David Dawson plays Jarman.",
+      "clue_origin": "model",
+      "source": {
+        "title": "Elsinore’s invented reconciliation between Ian Charleson and Derek Jarman is an abuse of artistic licence",
+        "url": "https://www.theguardian.com/film/2026/dec/29/elsinore-biopics-derek-jarman-hiv",
+        "published_date": "2026-12-29"
+      }
+    },
+    "JARMAN": {
+      "clue": "Elsinore’s invented reconciliation between Ian Charleson and Derek ___ is an abuse of artistic licence",
+      "evidence": "Elsinore’s invented reconciliation between Ian Charleson and Derek JARMAN is an abuse of artistic licence",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Elsinore’s invented reconciliation between Ian Charleson and Derek Jarman is an abuse of artistic licence",
+        "url": "https://www.theguardian.com/film/2026/dec/29/elsinore-biopics-derek-jarman-hiv",
+        "published_date": "2026-12-29"
+      }
+    },
+    "TENEO": {
+      "clue": "Advisers at ___ had sought a buyer.",
+      "evidence": "Advisers at TENEO had sought a buyer.",
+      "clue_origin": "model",
+      "source": {
+        "title": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
+        "url": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
+        "published_date": "2026-12-29"
+      }
+    },
+    "DISCOUNT": {
+      "clue": "Fortress owns the ___ chain.",
+      "evidence": "Fortress owns the DISCOUNT chain.",
+      "clue_origin": "model",
+      "source": {
+        "title": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
+        "url": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
+        "published_date": "2026-12-29"
+      }
+    },
+    "FORTRESS": {
+      "clue": "___ owns the discount chain.",
+      "evidence": "FORTRESS owns the discount chain.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
+        "url": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
+        "published_date": "2026-12-29"
+      }
+    },
+    "NOTICE": {
+      "clue": "Poundstretcher puts administrators on ___, with 3,000 jobs at risk",
+      "evidence": "Poundstretcher puts administrators on NOTICE, with 3,000 jobs at risk",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
+        "url": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
+        "published_date": "2026-12-29"
+      }
+    },
+    "TURF": {
+      "clue": "Leeds ended Hull’s unbeaten home run while Burnley won at ___ Moor.",
+      "evidence": "Leeds ended Hull’s unbeaten home run while Burnley won at TURF Moor.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Tottenham 1-1 Brighton, Hull 0-5 Leeds, Championship and more: clockwatch",
+        "url": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
+        "published_date": "2026-12-29"
+      }
+    },
+    "HULL": {
+      "clue": "Leeds ended ___’s unbeaten home run while Burnley won at Turf Moor.",
+      "evidence": "Leeds ended HULL’s unbeaten home run while Burnley won at Turf Moor.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Tottenham 1-1 Brighton, Hull 0-5 Leeds, Championship and more: clockwatch",
+        "url": "https://www.theguardian.com/football/live/2026/dec/29/tottenham-v-brighton-hull-v-leeds-championship-and-more-clockwatch",
+        "published_date": "2026-12-29"
+      }
+    },
+    "MONSTERS": {
+      "clue": "Duelling ___, tech bros and gory possessions: 30 films to look forward to in 2027",
+      "evidence": "Duelling MONSTERS, tech bros and gory possessions: 30 films to look forward to in 2027",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Duelling monsters, tech bros and gory possessions: 30 films to look forward to in 2027",
+        "url": "https://www.theguardian.com/film/2026/dec/29/30-films-to-look-forward-to-in-2027",
+        "published_date": "2026-12-29"
+      }
+    },
+    "NETWORK": {
+      "clue": "The spending is intended to balance supply and demand on the electricity ___.",
+      "evidence": "The spending is intended to balance supply and demand on the electricity NETWORK.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Great Britain’s grid operator to spend almost £5bn to keep lights on in 2026",
+        "url": "https://www.theguardian.com/business/2026/dec/29/great-britain-energy-operator-neso-spend-5bn-rebalance-grid",
+        "published_date": "2026-12-29"
+      }
+    },
+    "BALANCE": {
+      "clue": "The spending is intended to ___ supply and demand on the electricity network.",
+      "evidence": "The spending is intended to BALANCE supply and demand on the electricity network.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Great Britain’s grid operator to spend almost £5bn to keep lights on in 2026",
+        "url": "https://www.theguardian.com/business/2026/dec/29/great-britain-energy-operator-neso-spend-5bn-rebalance-grid",
+        "published_date": "2026-12-29"
+      }
+    }
+  },
+  "2026-12-30": {
+    "COACHES": {
+      "clue": "Ramsey left Oxford and brought ___ Tom Hutton and Chris Gunter to Bristol.",
+      "evidence": "Ramsey left Oxford and brought COACHES Tom Hutton and Chris Gunter to Bristol.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Aaron Ramsey confirmed as Bristol City head coach with club in relegation fight",
+        "url": "https://www.theguardian.com/football/2026/dec/30/aaron-ramsey-appointed-bristol-city-head-coach-oxford-united",
+        "published_date": "2026-12-30"
+      }
+    },
+    "OXFORD": {
+      "clue": "Ramsey left ___ and brought coaches Tom Hutton and Chris Gunter to Bristol.",
+      "evidence": "Ramsey left OXFORD and brought coaches Tom Hutton and Chris Gunter to Bristol.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Aaron Ramsey confirmed as Bristol City head coach with club in relegation fight",
+        "url": "https://www.theguardian.com/football/2026/dec/30/aaron-ramsey-appointed-bristol-city-head-coach-oxford-united",
+        "published_date": "2026-12-30"
+      }
+    },
+    "BRISTOL": {
+      "clue": "Aaron Ramsey confirmed as ___ City head coach with club in relegation fight",
+      "evidence": "Aaron Ramsey confirmed as BRISTOL City head coach with club in relegation fight",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Aaron Ramsey confirmed as Bristol City head coach with club in relegation fight",
+        "url": "https://www.theguardian.com/football/2026/dec/30/aaron-ramsey-appointed-bristol-city-head-coach-oxford-united",
+        "published_date": "2026-12-30"
+      }
+    },
+    "FIGHT": {
+      "clue": "Aaron Ramsey confirmed as Bristol City head coach with club in relegation ___",
+      "evidence": "Aaron Ramsey confirmed as Bristol City head coach with club in relegation FIGHT",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Aaron Ramsey confirmed as Bristol City head coach with club in relegation fight",
+        "url": "https://www.theguardian.com/football/2026/dec/30/aaron-ramsey-appointed-bristol-city-head-coach-oxford-united",
+        "published_date": "2026-12-30"
+      }
+    },
+    "SPIDER": {
+      "clue": "___-Man helped draw summer audiences.",
+      "evidence": "SPIDER-Man helped draw summer audiences.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "UK cinema is set to top £1bn at the box office – but has it really bounced back?",
+        "url": "https://www.theguardian.com/film/2026/dec/30/uk-cinema-box-office-boom-revenue",
+        "published_date": "2026-12-30"
+      }
+    },
+    "MINUTES": {
+      "clue": "December ___ showed broad support for raising rates again to curb inflation.",
+      "evidence": "December MINUTES showed broad support for raising rates again to curb inflation.",
+      "clue_origin": "model",
+      "source": {
+        "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+        "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+        "published_date": "2026-12-30"
+      }
+    },
+    "CURB": {
+      "clue": "December minutes showed broad support for raising rates again to ___ inflation.",
+      "evidence": "December minutes showed broad support for raising rates again to CURB inflation.",
+      "clue_origin": "model",
+      "source": {
+        "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+        "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+        "published_date": "2026-12-30"
+      }
+    },
+    "RATES": {
+      "clue": "December minutes showed broad support for raising ___ again to curb inflation.",
+      "evidence": "December minutes showed broad support for raising RATES again to curb inflation.",
+      "clue_origin": "model",
+      "source": {
+        "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+        "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+        "published_date": "2026-12-30"
+      }
+    },
+    "INFLATION": {
+      "clue": "December minutes showed broad support for raising rates again to curb ___.",
+      "evidence": "December minutes showed broad support for raising rates again to curb INFLATION.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+        "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+        "published_date": "2026-12-30"
+      }
+    },
+    "RED": {
+      "clue": "Aldershot Town sack player after second ___ card in a month for wild tackles",
+      "evidence": "Aldershot Town sack player after second RED card in a month for wild tackles",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Aldershot Town sack player after second red card in a month for wild tackles",
+        "url": "https://www.theguardian.com/football/2026/dec/30/aldershot-town-sack-tyrese-dyce-second-red-card-in-month",
+        "published_date": "2026-12-30"
+      }
+    },
+    "CARD": {
+      "clue": "Aldershot Town sack player after second red ___ in a month for wild tackles",
+      "evidence": "Aldershot Town sack player after second red CARD in a month for wild tackles",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Aldershot Town sack player after second red card in a month for wild tackles",
+        "url": "https://www.theguardian.com/football/2026/dec/30/aldershot-town-sack-tyrese-dyce-second-red-card-in-month",
+        "published_date": "2026-12-30"
+      }
+    },
+    "TACKLES": {
+      "clue": "Aldershot Town sack player after second red card in a month for wild ___",
+      "evidence": "Aldershot Town sack player after second red card in a month for wild TACKLES",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Aldershot Town sack player after second red card in a month for wild tackles",
+        "url": "https://www.theguardian.com/football/2026/dec/30/aldershot-town-sack-tyrese-dyce-second-red-card-in-month",
+        "published_date": "2026-12-30"
+      }
+    },
+    "WILD": {
+      "clue": "Aldershot Town sack player after second red card in a month for ___ tackles",
+      "evidence": "Aldershot Town sack player after second red card in a month for WILD tackles",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Aldershot Town sack player after second red card in a month for wild tackles",
+        "url": "https://www.theguardian.com/football/2026/dec/30/aldershot-town-sack-tyrese-dyce-second-red-card-in-month",
+        "published_date": "2026-12-30"
+      }
+    },
+    "INVITE": {
+      "clue": "The novelist had criticised Rogen’s character in The ___.",
+      "evidence": "The novelist had criticised Rogen’s character in The INVITE.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+        "url": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
+        "published_date": "2026-12-30"
+      }
+    },
+    "NOVELIST": {
+      "clue": "The ___ had criticised Rogen’s character in The Invite.",
+      "evidence": "The NOVELIST had criticised Rogen’s character in The Invite.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+        "url": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
+        "published_date": "2026-12-30"
+      }
+    },
+    "CALLING": {
+      "clue": "Joyce Carol Oates apologises to Seth Rogen’s mother after ___ actor ‘thoroughly unattractive’",
+      "evidence": "Joyce Carol Oates apologises to Seth Rogen’s mother after CALLING actor ‘thoroughly unattractive’",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+        "url": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
+        "published_date": "2026-12-30"
+      }
+    },
+    "ACTOR": {
+      "clue": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling ___ ‘thoroughly unattractive’",
+      "evidence": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling ACTOR ‘thoroughly unattractive’",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+        "url": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
+        "published_date": "2026-12-30"
+      }
+    },
+    "MINCE": {
+      "clue": "Shoppers bought thirty million ___ pies.",
+      "evidence": "Shoppers bought thirty million MINCE pies.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Aldi’s takings in run-up to Christmas flatline despite record 65m transactions",
+        "url": "https://www.theguardian.com/business/2026/dec/30/aldi-christmas-earnings-flatline-record-transactions",
+        "published_date": "2026-12-30"
+      }
+    },
+    "TAKINGS": {
+      "clue": "Aldi’s ___ in run-up to Christmas flatline despite record 65m transactions",
+      "evidence": "Aldi’s TAKINGS in run-up to Christmas flatline despite record 65m transactions",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Aldi’s takings in run-up to Christmas flatline despite record 65m transactions",
+        "url": "https://www.theguardian.com/business/2026/dec/30/aldi-christmas-earnings-flatline-record-transactions",
+        "published_date": "2026-12-30"
+      }
+    },
+    "PIES": {
+      "clue": "Shoppers bought thirty million mince ___.",
+      "evidence": "Shoppers bought thirty million mince PIES.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Aldi’s takings in run-up to Christmas flatline despite record 65m transactions",
+        "url": "https://www.theguardian.com/business/2026/dec/30/aldi-christmas-earnings-flatline-record-transactions",
+        "published_date": "2026-12-30"
+      }
+    },
+    "RUN": {
+      "clue": "Aldi’s takings in ___-up to Christmas flatline despite record 65m transactions",
+      "evidence": "Aldi’s takings in RUN-up to Christmas flatline despite record 65m transactions",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Aldi’s takings in run-up to Christmas flatline despite record 65m transactions",
+        "url": "https://www.theguardian.com/business/2026/dec/30/aldi-christmas-earnings-flatline-record-transactions",
+        "published_date": "2026-12-30"
+      }
+    }
+  },
+  "2026-12-31": {
+    "MIDPOINT": {
+      "clue": "The club’s women stood third in their division at the season’s ___.",
+      "evidence": "The club’s women stood third in their division at the season’s MIDPOINT.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Title-chasing Stoke City rule out promotion to WSL2 under billionaire owner",
+        "url": "https://www.theguardian.com/football/2026/dec/31/stoke-rule-out-promotion-womens-team-wsl2-billionaire-owner",
+        "published_date": "2026-12-31"
+      }
+    },
+    "DIVISION": {
+      "clue": "The club’s women stood third in their ___ at the season’s midpoint.",
+      "evidence": "The club’s women stood third in their DIVISION at the season’s midpoint.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Title-chasing Stoke City rule out promotion to WSL2 under billionaire owner",
+        "url": "https://www.theguardian.com/football/2026/dec/31/stoke-rule-out-promotion-womens-team-wsl2-billionaire-owner",
+        "published_date": "2026-12-31"
+      }
+    },
+    "SEASON": {
+      "clue": "The club’s women stood third in their division at the ___’s midpoint.",
+      "evidence": "The club’s women stood third in their division at the SEASON’s midpoint.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Title-chasing Stoke City rule out promotion to WSL2 under billionaire owner",
+        "url": "https://www.theguardian.com/football/2026/dec/31/stoke-rule-out-promotion-womens-team-wsl2-billionaire-owner",
+        "published_date": "2026-12-31"
+      }
+    },
+    "THIRD": {
+      "clue": "The club’s women stood ___ in their division at the season’s midpoint.",
+      "evidence": "The club’s women stood THIRD in their division at the season’s midpoint.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Title-chasing Stoke City rule out promotion to WSL2 under billionaire owner",
+        "url": "https://www.theguardian.com/football/2026/dec/31/stoke-rule-out-promotion-womens-team-wsl2-billionaire-owner",
+        "published_date": "2026-12-31"
+      }
+    },
+    "CREDIT": {
+      "clue": "Novelist Gustav Hasford disputed his screenwriting ___ on the Vietnam film.",
+      "evidence": "Novelist Gustav Hasford disputed his screenwriting CREDIT on the Vietnam film.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Letters reveal feud between Stanley Kubrick and Full Metal Jacket writer",
+        "url": "https://www.theguardian.com/film/2026/dec/31/stanley-kubrick-feud-full-metal-jacket-writer-gustav-hasford-letters",
+        "published_date": "2026-12-31"
+      }
+    },
+    "FULL": {
+      "clue": "Letters reveal feud between Stanley Kubrick and ___ Metal Jacket writer",
+      "evidence": "Letters reveal feud between Stanley Kubrick and FULL Metal Jacket writer",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Letters reveal feud between Stanley Kubrick and Full Metal Jacket writer",
+        "url": "https://www.theguardian.com/film/2026/dec/31/stanley-kubrick-feud-full-metal-jacket-writer-gustav-hasford-letters",
+        "published_date": "2026-12-31"
+      }
+    },
+    "METAL": {
+      "clue": "Letters reveal feud between Stanley Kubrick and Full ___ Jacket writer",
+      "evidence": "Letters reveal feud between Stanley Kubrick and Full METAL Jacket writer",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Letters reveal feud between Stanley Kubrick and Full Metal Jacket writer",
+        "url": "https://www.theguardian.com/film/2026/dec/31/stanley-kubrick-feud-full-metal-jacket-writer-gustav-hasford-letters",
+        "published_date": "2026-12-31"
+      }
+    },
+    "KUBRICK": {
+      "clue": "Letters reveal feud between Stanley ___ and Full Metal Jacket writer",
+      "evidence": "Letters reveal feud between Stanley KUBRICK and Full Metal Jacket writer",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Letters reveal feud between Stanley Kubrick and Full Metal Jacket writer",
+        "url": "https://www.theguardian.com/film/2026/dec/31/stanley-kubrick-feud-full-metal-jacket-writer-gustav-hasford-letters",
+        "published_date": "2026-12-31"
+      }
+    },
+    "KIOSKS": {
+      "clue": "BT intends to preserve its remaining ___",
+      "evidence": "BT intends to preserve its remaining KIOSKS",
+      "clue_origin": "model",
+      "source": {
+        "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
+        "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
+        "published_date": "2026-12-31"
+      }
+    },
+    "RECEPTION": {
+      "clue": "BT intends to preserve its remaining kiosks, including those serving areas with poor mobile ___.",
+      "evidence": "BT intends to preserve its remaining kiosks, including those serving areas with poor mobile RECEPTION.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
+        "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
+        "published_date": "2026-12-31"
+      }
+    },
+    "SERVING": {
+      "clue": "BT intends to preserve its remaining kiosks, including those ___ areas with poor mobile reception.",
+      "evidence": "BT intends to preserve its remaining kiosks, including those SERVING areas with poor mobile reception.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
+        "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
+        "published_date": "2026-12-31"
+      }
+    },
+    "AREAS": {
+      "clue": "BT intends to preserve its remaining kiosks, including those serving ___ with poor mobile reception.",
+      "evidence": "BT intends to preserve its remaining kiosks, including those serving AREAS with poor mobile reception.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
+        "url": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
+        "published_date": "2026-12-31"
+      }
+    },
+    "FAMILY": {
+      "clue": "Pegah Ahangarani uses her ___’s memories to explore political upheaval.",
+      "evidence": "Pegah Ahangarani uses her FAMILY’s memories to explore political upheaval.",
+      "clue_origin": "model",
+      "source": {
+        "title": "Rehearsals for a Revolution review – powerfully personal picture of Iranian history",
+        "url": "https://www.theguardian.com/film/2026/dec/31/rehearsals-for-a-revolution-review-pegah-ahangarani-iran",
+        "published_date": "2026-12-31"
+      }
+    },
+    "UPHEAVAL": {
+      "clue": "Pegah Ahangarani uses her family’s memories to explore political ___.",
+      "evidence": "Pegah Ahangarani uses her family’s memories to explore political UPHEAVAL.",
+      "clue_origin": "model",
+      "source": {
+        "title": "Rehearsals for a Revolution review – powerfully personal picture of Iranian history",
+        "url": "https://www.theguardian.com/film/2026/dec/31/rehearsals-for-a-revolution-review-pegah-ahangarani-iran",
+        "published_date": "2026-12-31"
+      }
+    },
+    "PICTURE": {
+      "clue": "Rehearsals for a Revolution review – powerfully personal ___ of Iranian history",
+      "evidence": "Rehearsals for a Revolution review – powerfully personal PICTURE of Iranian history",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Rehearsals for a Revolution review – powerfully personal picture of Iranian history",
+        "url": "https://www.theguardian.com/film/2026/dec/31/rehearsals-for-a-revolution-review-pegah-ahangarani-iran",
+        "published_date": "2026-12-31"
+      }
+    },
+    "HISTORY": {
+      "clue": "Rehearsals for a Revolution review – powerfully personal picture of Iranian ___",
+      "evidence": "Rehearsals for a Revolution review – powerfully personal picture of Iranian HISTORY",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Rehearsals for a Revolution review – powerfully personal picture of Iranian history",
+        "url": "https://www.theguardian.com/film/2026/dec/31/rehearsals-for-a-revolution-review-pegah-ahangarani-iran",
+        "published_date": "2026-12-31"
+      }
+    },
+    "TRUMP": {
+      "clue": "___ signs bill banning Chinese car sales in US until at least 2042",
+      "evidence": "TRUMP signs bill banning Chinese car sales in US until at least 2042",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+        "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+        "published_date": "2026-12-31"
+      }
+    },
+    "BILL": {
+      "clue": "Trump signs ___ banning Chinese car sales in US until at least 2042",
+      "evidence": "Trump signs BILL banning Chinese car sales in US until at least 2042",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+        "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+        "published_date": "2026-12-31"
+      }
+    },
+    "MOTH": {
+      "clue": "___ is among the brands benefiting from the shift toward ready-mixed drinks.",
+      "evidence": "MOTH is among the brands benefiting from the shift toward ready-mixed drinks.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Crack open a tinnie! Canned cocktail and premixed drink sales leap 28%",
+        "url": "https://www.theguardian.com/business/2026/dec/31/canned-cocktail-tins-premixed-drinks-sales-leap-2026",
+        "published_date": "2026-12-31"
+      }
+    },
+    "LEAP": {
+      "clue": "Crack open a tinnie! Canned cocktail and premixed drink sales ___ 28%",
+      "evidence": "Crack open a tinnie! Canned cocktail and premixed drink sales LEAP 28%",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Crack open a tinnie! Canned cocktail and premixed drink sales leap 28%",
+        "url": "https://www.theguardian.com/business/2026/dec/31/canned-cocktail-tins-premixed-drinks-sales-leap-2026",
+        "published_date": "2026-12-31"
+      }
+    },
+    "READY": {
+      "clue": "Moth is among the brands benefiting from the shift toward ___-mixed drinks.",
+      "evidence": "Moth is among the brands benefiting from the shift toward READY-mixed drinks.",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Crack open a tinnie! Canned cocktail and premixed drink sales leap 28%",
+        "url": "https://www.theguardian.com/business/2026/dec/31/canned-cocktail-tins-premixed-drinks-sales-leap-2026",
+        "published_date": "2026-12-31"
+      }
+    },
+    "COCKTAIL": {
+      "clue": "Crack open a tinnie! Canned ___ and premixed drink sales leap 28%",
+      "evidence": "Crack open a tinnie! Canned COCKTAIL and premixed drink sales leap 28%",
+      "clue_origin": "source_repair",
+      "source": {
+        "title": "Crack open a tinnie! Canned cocktail and premixed drink sales leap 28%",
+        "url": "https://www.theguardian.com/business/2026/dec/31/canned-cocktail-tins-premixed-drinks-sales-leap-2026",
+        "published_date": "2026-12-31"
+      }
+    }
+  }
+}
